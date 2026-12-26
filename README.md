@@ -2,8 +2,12 @@
 
 แอปวางแผนธุรกิจดีลเลอร์ระยะ 3, 5, 10 และ 20 ปี แยกรายสาขา (HWC 6S และ HWS 3S)
 
-- Version 4.2
+- Version 5
 - ใช้งาน: https://lvl013-glitch.github.io/dealer-long-term-plan/
 - ตัวเลขที่ดีลเลอร์กรอกเก็บอยู่ในเครื่องของแต่ละคน ไม่ถูกส่งขึ้น GitHub
 - `network.json` ชื่อ อำเภอ และพิกัดสาขา HWC และ HWS, `thailand.json` ขอบเขตจังหวัด (Natural Earth)
 - แผนที่ใช้ Leaflet และ OpenStreetMap
+
+## เปิดใช้ Google Maps
+
+ใส่ API Key ใน `config.json` ช่อง `googleMapsKey` (เปิด Maps JavaScript API และ Places API (New) และจำกัด Key ให้ใช้ได้เฉพาะ `https://lvl013-glitch.github.io/*`) ถ้าเว้นว่าง แอปจะใช้ OpenStreetMap
