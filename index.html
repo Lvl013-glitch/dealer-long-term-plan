@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>แผนธุรกิจร้าน 20 ปี</title>
+<meta name="claude:search" content="แอปวางแผนธุรกิจระยะยาวภาษาไทยสำหรับร้านผู้จำหน่ายรถจักรยานยนต์ เลือกสาขา HWC และ HWS จากแผนที่จังหวัด กรอกยอดขาย บริการ อะไหล่ พนักงาน และค่าใช้จ่าย 8 ขั้น แล้วดูกำไรแยกสาขาแบบ 6S และ 3S เงินที่ต้องใช้แต่ละปี และสิ่งที่ต้องเพิ่มใน 3, 5, 10 และ 20 ปี ตัวหนังสือใหญ่ สีแดงขาว dealer branch business plan calculator">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai+Looped:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161517);--ink:light-dark(#1b1a1c,#f4f1f0);--mut:light-dark(#5c585c,#b9b2b3);--line:light-dark(#d5d0d0,#454044);--soft:light-dark(#f5f2f1,#232124);--red:light-dark(#c0102c,#8a0d22);--redt:light-dark(#b00d27,#ff8b98);--yel:#ffd43b;--pos:light-dark(#1457ad,#6fabf5);--neg:light-dark(#b04a00,#f5a053)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+html{font-size:106%;scroll-padding-top:80px}html.big{font-size:122%}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 "IBM Plex Sans Thai Looped","Sarabun","Leelawadee UI",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(1.75rem,5vw,2.7rem);line-height:1.25;text-wrap:balance}h2{font-size:clamp(1.5rem,4vw,2rem);line-height:1.3}h3{font-size:1.15rem;line-height:1.45}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--pos);outline-offset:2px}
+.w{max-width:1080px;margin:auto;padding-inline:16px}.scroll{overflow-x:auto}.mut{color:var(--mut)}small{font-size:.88rem}
+.b{min-height:52px;padding:8px 22px;border-radius:10px;border:2px solid var(--line);background:var(--bg);font-weight:600}
+.b.p{background:var(--red);border-color:var(--red);color:#fff}.b.y{background:var(--yel);border-color:var(--yel);color:#1b1a1c}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--red);color:#fff}
+header .w{display:flex;align-items:center;gap:8px;padding-block:8px}
+a{color:var(--pos)}header strong{flex:1;font-size:1.05rem;line-height:1.3}
+header button{min-height:46px;border:0;border-radius:8px;background:#0003;color:#fff;padding:4px 14px;font-weight:600;flex:none}
+header :focus-visible,.hero :focus-visible{outline-color:#fff}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .w{display:flex;gap:4px;padding-block:6px;overflow-x:auto;scrollbar-width:none}
+nav button{flex:none;min-height:46px;border:0;background:none;border-radius:8px;padding:4px 13px;color:var(--mut);font-weight:600}
+nav button[aria-current]{background:var(--ink);color:var(--bg)}
+</style>
+<header><div class="w"><strong id="brand">แผนธุรกิจร้าน 20 ปี</strong><button id="bigBtn" aria-pressed="false">ตัวใหญ่ขึ้น</button><button id="saveBtn">สำรองข้อมูล</button></div></header>
+<nav aria-label="ขั้นตอน"><div class="w" id="nav"></div></nav>
+<style>
+.hero{background:var(--red);color:#fff;padding-block:20px 0}
+.hero p{max-width:34em;margin-top:10px;font-size:1.08rem}.hero .row{margin-top:20px}.hero .b{border-color:#fff}.hero .b.o{background:none}
+.stairs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;align-items:end;height:310px;margin-top:22px}
+.stairs button{border:0;background:none;color:#fff;padding:0;text-align:start;display:flex;flex-direction:column;justify-content:flex-end;height:100%;line-height:1.35}
+.stairs i{display:block;background:#fff;border-radius:8px 8px 0 0;margin-top:8px;min-height:4px}.stairs button:last-child i{background:var(--yel)}
+.stairs b{font-size:clamp(1.2rem,4vw,2rem);line-height:1.2}.stairs span{font-size:.88rem}
+main{padding-bottom:130px}
+.step{padding-block:26px}.step>p{margin-top:6px;max-width:44em}
+fieldset{border:0;margin:26px 0 0;padding:0}legend{padding:0;font-size:1.2rem;font-weight:700;margin-bottom:4px}
+.f{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:6px 20px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}
+.f label{font-weight:600}.f small{display:block;font-weight:400;color:var(--mut)}
+.num{display:grid;grid-template-columns:50px minmax(0,1fr) 50px;border:2px solid var(--line);border-radius:10px;background:var(--bg);overflow:hidden}
+.num:focus-within{border-color:var(--pos)}
+.num button{border:0;background:var(--soft);font-size:1.5rem;line-height:1;min-height:50px}
+.num span{display:flex;align-items:center;gap:6px;padding:0 8px}
+.num input{border:0;background:none;width:100%;flex:1;font-size:1.2rem;font-weight:700;text-align:end;height:50px;outline:0}
+.num i{font-style:normal;color:var(--mut);font-size:.88rem;white-space:nowrap}
+.t{width:100%;min-height:52px;border:2px solid var(--line);border-radius:10px;background:var(--bg);padding:6px 12px}
+.r{display:grid;gap:8px 12px;padding:14px 0;border-bottom:1px solid var(--line);align-items:end;grid-template-columns:repeat(12,minmax(0,1fr))}
+.r>div{grid-column:span 3}.r>.w4{grid-column:span 4}.r>.w5{grid-column:span 5}.r>.w2{grid-column:span 2}.r>div>label{font-size:.88rem;color:var(--mut)}
+.del{min-height:50px;width:100%;border:0;background:none;color:var(--redt);font-weight:600;text-decoration:underline;padding:0}
+.add{margin-top:14px}
+.sum{margin-top:28px;background:var(--yel);color:#1b1a1c;border-radius:12px;padding:16px 20px;display:flex;flex-wrap:wrap;gap:4px 34px}
+.sum div{flex:1 1 200px}.sum b{display:block;font-size:1.6rem;line-height:1.35}
+.warn{margin-top:14px;padding:12px 16px;border-radius:10px;border:2px solid var(--neg);color:var(--ink)}.warn b{color:var(--neg)}
+.note{margin-top:14px;padding:12px 16px;border-radius:10px;background:var(--soft)}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.seg button{min-height:50px;padding:6px 18px;border:2px solid var(--line);border-radius:10px;background:var(--bg);font-weight:600}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}.pers .f{grid-template-columns:minmax(0,1fr)}
+details{margin-top:22px;border-top:1px solid var(--line)}summary{min-height:52px;padding:12px 0;font-weight:600;cursor:pointer}
+footer{position:fixed;inset:auto 0 0;z-index:6;background:var(--bg);border-top:2px solid var(--ink)}
+footer .w{display:flex;gap:10px;align-items:center;padding-block:8px;padding-bottom:max(8px,env(safe-area-inset-bottom))}
+footer div div{flex:1;line-height:1.25}footer b{font-size:1.3rem;display:block}
+.bad{color:var(--neg)}.good{color:var(--pos)}
+@media(max-width:640px){.f{grid-template-columns:minmax(0,1fr)}.r{grid-template-columns:repeat(2,minmax(0,1fr))}.r>div,.r>.w4,.r>.w5,.r>.full{grid-column:span 2}.r>.w2:not(.full){grid-column:span 2}.pers{grid-template-columns:minmax(0,1fr)}.b{padding-inline:16px}.stairs{height:270px}.stairs span{font-size:.8rem}}
+</style>
+<main id="main"></main>
+<style>
+.res{background:var(--red);color:#fff;padding-block:26px}.res .big{font-size:clamp(2.1rem,8vw,4rem);font-weight:700;line-height:1.2;color:var(--yel)}
+.res .seg button{background:none;border-color:#fff9;color:#fff}.res .seg button[aria-pressed=true]{background:#fff;color:#1b1a1c;border-color:#fff}
+.kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 24px;margin-top:20px;border-top:1px solid #fff8;padding-top:14px}.kp b{display:block;font-size:1.25rem;line-height:1.4}
+section{padding-top:36px}
+.ch{display:flex;gap:3px;height:270px;margin-top:16px;position:relative}
+.ch button{flex:1;border:0;background:none;padding:0;position:relative;height:100%}
+.ch button i{position:absolute;left:0;right:0;background:var(--pos);border-radius:3px 3px 0 0;min-height:2px}
+.ch button.n i{background:repeating-linear-gradient(45deg,var(--neg) 0 5px,transparent 5px 8px);outline:1px solid var(--neg);border-radius:0 0 3px 3px}
+.ch button.off i{opacity:.35}.ch button.sel{background:var(--soft)}
+.ax{display:flex;gap:3px;border-top:1px solid var(--line);font-size:.8rem;color:var(--mut)}.ax span{flex:1;text-align:center;white-space:nowrap;overflow:visible}
+.read{background:var(--soft);border-radius:10px;padding:12px 16px;margin-top:10px}
+.hb{display:grid;grid-template-columns:200px minmax(0,1fr) 150px;gap:4px 12px;align-items:center;padding:7px 0}.hb i{display:block;height:20px;border-radius:0 4px 4px 0;background:var(--pos);min-width:2px}.hb.c i{background:var(--neg)}.hb b{text-align:end;white-space:nowrap}
+table{border-collapse:collapse;width:100%;margin-top:12px}th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums}th:first-child,td:first-child{text-align:start;position:sticky;left:0;background:var(--bg)}thead th{border-bottom:2px solid var(--ink)}td.hi,th.hi{background:color-mix(in srgb,var(--yel) 32%,var(--bg))}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 36px;margin-top:14px}
+.two article{border-top:4px solid var(--red);padding-top:12px}.two dl{margin:8px 0 12px;display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:6px 10px}dt{font-weight:700}dd{margin:0}
+ul.ad{margin:10px 0 0;padding-inline-start:1.2em}ul.ad li{margin:8px 0;max-width:46em}
+dialog{border:0;border-radius:14px;padding:22px;max-width:620px;width:calc(100% - 24px);background:var(--bg);color:var(--ink)}dialog::backdrop{background:#0009}dialog textarea{height:130px;margin:12px 0;font-size:16px}
+#toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);z-index:9;background:var(--ink);color:var(--bg);border-radius:10px;padding:10px 18px;display:flex;gap:14px;align-items:center;width:max-content;max-width:calc(100% - 24px)}#toast button{border:0;background:none;color:inherit;font-weight:700;text-decoration:underline;min-height:44px}
+@media(max-width:640px){.kp{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}.hb{grid-template-columns:minmax(0,1fr) auto}.hb span{grid-column:1}.hb b{grid-column:2;grid-row:1}.hb div{grid-column:1/-1}th,td{padding:9px 8px}td:first-child,th:first-child{white-space:normal;width:7.6rem;min-width:7.6rem}}
+@media print{nav,footer,header button,.np,#toast{display:none!important}main{padding:0}.res,header{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+.mapw{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 28px;margin-top:14px;align-items:start}
+.map{display:block;width:100%;background:light-dark(#dbe9f3,#1d2a35);border-radius:12px}.map.wait{aspect-ratio:1.12;display:grid;place-items:center;color:var(--mut)}
+svg.map path{fill:light-dark(#f3f0ec,#2f2d31);stroke:light-dark(#b9b3ad,#565157);stroke-width:.25}svg.map path.on{fill:light-dark(#fff,#454147);stroke:light-dark(#6d676b,#a19a9f);stroke-width:.4}
+svg.map text{font-size:2.5px;text-anchor:middle;fill:var(--mut);pointer-events:none}
+.pin{stroke:#fff;stroke-width:.6;cursor:pointer}.pin.C,.lg .C,.tabs .C{fill:#d0142f;background:#d0142f}.pin.S,.lg .S,.tabs .S{fill:#1b1a1c;background:#1b1a1c}.pin.new{stroke:#1b1a1c;fill:var(--yel)}.pin.sel{stroke:var(--yel);stroke-width:1}.oth{fill:light-dark(#8b8589,#9a9398)}
+.lg{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:8px;font-size:.88rem}.lg i,.tabs i{display:inline-block;width:.8em;height:.8em;border-radius:50%;margin-inline-end:7px;border:1px solid #fff9}.lg .new{background:var(--yel);border-color:#1b1a1c}.lg .oth{background:light-dark(#8b8589,#9a9398)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;max-height:300px;overflow-y:auto}.mapw .tabs{margin-top:0}.tabs button{min-height:48px;padding:6px 14px;border:2px solid var(--line);border-radius:10px;background:var(--bg);font-weight:600;text-align:start}.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.card{margin-top:26px;border-top:4px solid var(--red);padding-top:16px}.card h3{font-size:1.35rem}
+.pol{margin-top:20px;background:var(--soft);border-radius:10px;padding:14px 16px}.pol div{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.pol span{border-radius:6px;padding:3px 10px;font-size:.92rem;border:2px solid var(--pos)}.pol .no{border:2px dashed var(--neg);color:var(--neg);font-weight:600}
+.ck{margin-top:12px;max-height:360px;overflow-y:auto;border:2px solid var(--line);border-radius:10px;padding:4px 14px}.ck label{display:flex;gap:12px;align-items:center;min-height:50px;border-bottom:1px solid var(--line)}.ck label:last-child{border:0}.ck input{width:24px;height:24px;flex:none;accent-color:var(--red)}
+.r.pl{grid-template-columns:repeat(2,minmax(0,1fr));padding-top:0;margin-bottom:14px}.r.pl>.full{grid-column:span 1}
+#pinm{margin-top:6px}#pinm a{color:var(--pos)}
+.cmp small,th small{display:block;font-weight:400}.cmp .gh td{font-weight:700;padding-top:18px;border-bottom:2px solid var(--line)}.tt td{font-weight:700;border-top:2px solid var(--ink)}
+.ystep{display:flex;gap:8px;margin-top:14px;align-items:center}.ystep label{flex:1;max-width:320px}.ystep .b{flex:none}.ystep .b:disabled{opacity:.4}
+.big2{font-size:1.5rem;font-weight:700}
+@media(max-width:700px){.mapw{grid-template-columns:minmax(0,1fr)}}@media(max-width:640px){.f{grid-template-columns:minmax(0,1fr)}.ystep .b{padding-inline:12px}.r.pl>.yr{grid-column:span 2}}
+.map.live{aspect-ratio:1.12;z-index:0;position:relative}.map.live a{color:#1457ad}
+</style>
+<footer id="foot"><div class="w"><button class="b" id="prev">กลับ</button><div><small id="fl">กำไรร้านต่อเดือนตอนนี้</small><b id="fv" aria-live="polite"></b></div><button class="b p" id="next">ถัดไป</button></div></footer>
+<div id="toast" role="status" hidden><span></span><button>เรียกคืน</button></div>
+<dialog id="dlg" aria-labelledby="dh"><h2 id="dh">สำรองข้อมูลแผน</h2><p class="mut">แอปจำข้อมูลไว้ในเครื่องนี้ให้เอง ถ้าจะเปลี่ยนเครื่องหรือส่งแผนให้คนอื่น ให้คัดลอกรหัสนี้ไปวางในช่องเดียวกันที่อีกเครื่อง รหัสนี้มีตัวเลขของร้านทั้งหมด ส่งให้เฉพาะคนที่ไว้ใจ</p><textarea class="t" id="code" aria-label="รหัสข้อมูลแผน" spellcheck="false"></textarea><p id="dm" class="bad" role="alert"></p><div class="row"><button class="b p" id="cp">คัดลอกรหัส</button><button class="b" id="ld">เปิดแผนจากรหัสที่วาง</button><button class="b" id="cl">ปิด</button></div></dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const KEY='dealer-plan-20y-v1',copy=o=>JSON.parse(JSON.stringify(o));
+/* ---------- นิยาม ---------- */
+const SS=[['sale','Sale','ขาย'],['svc','Service','บริการ'],['part','Spare part','อะไหล่'],['used','Second hand','มือสอง'],['safe','Safety','เซฟตี้'],['soc','Social','Social']],DK=SS.map(s=>s[0]),GK=[...DK,'gen'],POL={C:DK,S:DK.slice(0,3)};
+const TN={C:'HWC',S:'HWS'};
+const ROLE=['ขาย','บริการ (ช่าง)','อะไหล่','รถมือสอง','เซฟตี้ไรดิ้ง','Social media','ผู้จัดการร้าน','บัญชี','สินเชื่อ','พนักงานต้อนรับลูกค้า','คนขับรถขนส่ง','แม่บ้าน','อื่นๆ'],LV=['ปฏิบัติงาน','ชำนาญงาน','หัวหน้างาน','ผู้จัดการ'];
+const dep=r=>DK[ROLE.indexOf(r)]||'gen',DN={sale:'ขาย',svc:'บริการ (ช่าง)',part:'อะไหล่',used:'มือสอง',safe:'เซฟตี้ไรดิ้ง',soc:'Social media',gen:'ผู้จัดการ บัญชี ต้อนรับ และอื่นๆ'};
+/* ---------- ข้อมูลตัวอย่าง ---------- */
+const st=(b,role,lv,n,pay)=>({b,role,lv,n,pay}),it=(name,v)=>({name,v});
+const team=(b,L)=>L.map(x=>st(b,...x));
+const BR=(id,t,name,prov,amp,lat,lng,u,on,pm,gr,parts,stock,used,safe,fix,van)=>({id,t,name,prov,amp,lat,lng,u,on,pm,gr,parts,stock,used,safe,fix,van});
+const DEF={v:2,shop:'',y1:2570,sample:1,
+ br:[BR('b1','C','สาขาหลัก','นครสวรรค์','เมืองนครสวรรค์',15.70,100.13,90,12,360,160,40000,900000,8,40,75000,2),BR('b2','S','สาขาตาคลี','นครสวรรค์','ตาคลี',15.26,100.34,35,0,130,50,10000,250000,0,0,32000,1),BR('b3','S','สาขาชุมแสง','นครสวรรค์','ชุมแสง',15.90,100.31,35,0,130,50,10000,250000,0,0,32000,1)],
+ mix:{FM:{q:62,gp:3200,pr:47000},AT:{q:84,gp:4200,pr:62000},SP:{q:10,gp:7500,pr:105000},EV:{q:4,gp:3000,pr:55000}},
+ pm:{lab:150,part:140},gr:{lab:300,part:240},pmg:25,
+ own:{n:12,price:58000,down:15,rate:.9,term:24,bad:4,cof:6,cap:23},
+ fcom:{n:85,v:1500},used:{gp:4500,pr:32000},safeV:100,
+ other:[it('พ.ร.บ. ประกันภัย และงานทะเบียน',35000),it('ของแต่ง หมวกกันน็อก และเสื้อผ้า',30000)],
+ staff:[...team('b1',[['ผู้จัดการร้าน','ผู้จัดการ',1,35000],['ขาย','หัวหน้างาน',1,20000],['ขาย','ปฏิบัติงาน',4,13000],['บริการ (ช่าง)','หัวหน้างาน',1,21000],['บริการ (ช่าง)','ชำนาญงาน',2,16000],['บริการ (ช่าง)','ปฏิบัติงาน',2,13000],['อะไหล่','ปฏิบัติงาน',2,13500],['รถมือสอง','ปฏิบัติงาน',1,14000],['เซฟตี้ไรดิ้ง','ชำนาญงาน',1,16000],['Social media','ปฏิบัติงาน',1,15000],['พนักงานต้อนรับลูกค้า','ปฏิบัติงาน',1,12500],['คนขับรถขนส่ง','ปฏิบัติงาน',1,13000],['แม่บ้าน','ปฏิบัติงาน',1,11000]]),...['b2','b3'].flatMap(b=>team(b,[['ขาย','ปฏิบัติงาน',2,13000],['บริการ (ช่าง)','ชำนาญงาน',1,16000],['บริการ (ช่าง)','ปฏิบัติงาน',1,13000],['อะไหล่','ปฏิบัติงาน',1,13500]])),...team('HQ',[['บัญชี','ชำนาญงาน',2,17000]])],
+ bonus:1,welf:14000,
+ fix:[it('โปรแกรมร้านและอินเทอร์เน็ต',8000),it('ประกันภัยและรักษาความปลอดภัย',9000),it('ดอกเบี้ยเงินกู้ของร้าน',30000)],
+ vb:[it('ค่าคอมมิชชั่นพนักงานขาย',500),it('เตรียมรถก่อนส่งมอบ น้ำมัน และค่าส่งรถ',200),it('ของแถมลูกค้า',350),it('ดอกเบี้ยสต๊อกรถ',150)],
+ vj:[it('ค่าคอมมิชชั่นช่าง',25),it('ของใช้สิ้นเปลืองในศูนย์',10)],
+ act:[{name:'ออกบูธ ตลาดนัด ชุมชน',n:24,v:5000},{name:'ทดลองขับ โรงเรียน โรงงาน',n:12,v:6000},{name:'Event ใหญ่ เปิดตัวรถ',n:2,v:80000},{name:'อบรมขับขี่ปลอดภัย',n:6,v:4000},{name:'โฆษณาออนไลน์ (นับเป็นเดือน)',n:12,v:8000},{name:'ช่วยเหลือสังคม บริจาค ทุนการศึกษา',n:4,v:15000}],
+ inv:{sc:1200000,ss:350000,sy:10,tc:300000,ts:100000,ty:5},
+ van:{per:60,p:650000,y:8,c:6000},
+ once:[{name:'ระบบคอมพิวเตอร์และจอในโชว์รูม',v:250000,y:1}],
+ nb:{ramp:60,C:{inv:7000000,u:80,on:10,pm:300,gr:130,parts:30000,stock:800000,used:6,safe:30,fix:90000,van:1,sale:5,svc:5,part:2,nused:1,nsafe:1,nsoc:1,gen:3},S:{inv:2500000,u:35,on:0,pm:130,gr:50,parts:10000,stock:250000,used:0,safe:0,fix:35000,van:1,sale:2,svc:2,part:1,nused:0,nsafe:0,nsoc:0,gen:0}},
+ plan:[{id:'p1',t:'S',name:'สาขาใหม่ 1',prov:'นครสวรรค์',y:3},{id:'p2',t:'S',name:'สาขาใหม่ 2',prov:'อุทัยธานี',y:5},{id:'p3',t:'C',name:'สาขาใหม่ 4',prov:'อุทัยธานี',y:9},{id:'p4',t:'S',name:'สาขาใหม่ 3',prov:'ชัยนาท',y:15}],
+ per:[{g:3,s:4,ev:6,a:5},{g:3,s:4,ev:10,a:3},{g:2,s:3,ev:20,a:2},{g:1,s:2,ev:40,a:0}],
+ mg:2,hire:50,inf:2,wage:2.5,tax:20,cash:5000000,draw:600000,prin:240000,prinY:8,
+ notes:['','','','']};
+const HOR=[['3 ปี','ระยะสั้น',3,'Short term'],['5 ปี','ระยะกลาง',5,'Mid term'],['10 ปี','ระยะยาว',10,'Long term'],['20 ปี','ระยะยาวมาก',20,'Super long term']],PLEN=[3,2,5,10],PNM=['ปีที่ 1–3','ปีที่ 4–5','ปีที่ 6–10','ปีที่ 11–20'];
+const TY={FM:'รถครอบครัว',AT:'รถออโตเมติก',SP:'รถสปอร์ต',EV:'รถไฟฟ้า'};
+const PRE={'ระวังตัว':[[1,2,6,0],[1,2,10,0],[1,1,20,0],[0,1,35,0]],'ปานกลาง':[[3,4,6,5],[3,4,10,3],[2,3,20,2],[1,2,40,0]],'โตเร็ว':[[6,7,8,10],[5,6,15,5],[3,4,30,3],[2,3,50,1]]},PK=['g','s','ev','a'];
+
+/* ---------- สูตรคำนวณ ---------- */
+const sumv=a=>a.reduce((t,r)=>t+r.v,0),zero=k=>Object.fromEntries(k.map(x=>[x,0]));
+function eir(flat,n){if(!(n>=1)||flat<=0)return 0;const p=1/n+flat/100;let a=0,b=1;for(let i=0;i<80;i++){const r=(a+b)/2;(1-Math.pow(1+r,-n))/r*p>1?a=r:b=r}return a*1200}
+function deal(o){const F=o.price*(1-o.down/100),int=F*o.rate/100*o.term,bad=F*o.bad/100,avg=F*(o.term+1)/2,cost=avg*o.cof/1200;return{F,int,bad,cost,net:int-bad-cost,avg,pay:o.term?(F+int)/o.term:0,eir:eir(o.rate,o.term)}}
+function people(S){ // จำนวนคนและเงินเดือนแยกสาขาและงาน
+  const by={},pay=zero(GK),n=zero(GK);for(const r of S.staff){const k=dep(r.role),o=by[r.b]||(by[r.b]={n:zero(GK),p:zero(GK)});o.n[k]+=r.n;o.p[k]+=r.n*r.pay;n[k]+=r.n;pay[k]+=r.n*r.pay}
+  const T=GK.reduce((t,k)=>t+n[k],0),P=GK.reduce((t,k)=>t+pay[k],0),avg={};for(const k of GK)avg[k]=n[k]?pay[k]/n[k]:T?P/T:14000;return{by,avg}}
+function calc(S,stress=0){
+  const q=S.mix,Q=Object.values(q).reduce((t,m)=>t+m.q,0),sh={};for(const k in q)sh[k]=Q?q[k].q/Q:.25;
+  const d=deal(S.own),U0=S.br.reduce((t,b)=>t+b.u,0),ppl=people(S),fin=U0?(S.own.n*d.net+S.fcom.n*S.fcom.v)/U0:0,oth=U0?sumv(S.other)/U0:0,B0=S.br.length||1;
+  const all=S.br.map(b=>({...b,y:0,pp:ppl.by[b.id]||{n:zero(GK),p:zero(GK)}}));
+  for(const p of S.plan){const T=S.nb[p.t],n={sale:T.sale,svc:T.svc,part:T.part,used:T.nused,safe:T.nsafe,soc:T.nsoc,gen:T.gen},pp={n,p:{}};for(const k of GK)pp.p[k]=n[k]*ppl.avg[k];all.push({...T,...p,amp:'',lat:0,lng:0,y:Math.max(1,Math.round(p.y)),pp})}
+  const hq=ppl.by.HQ||{n:zero(GK),p:zero(GK)},ids=new Set(['HQ',...S.br.map(b=>b.id)]);for(const k in ppl.by)if(!ids.has(k))for(const g of GK){hq.n[g]+=ppl.by[k].n[g];hq.p[g]+=ppl.by[k].p[g]}
+  let gU=1,gS=1,gA=1,cash=S.cash,cap=0,needSum=0,book0=0,stock0=0,vans={},out=[];
+  for(let y=0;y<=20;y++){
+    const p=y<=3?0:y<=5?1:y<=10?2:3,P=S.per[p],k0=y-[0,3,5,10][p],L=PLEN[p];if(y){gU*=1+P.g/100;gS*=1+P.s/100;gA*=1+P.a/100}
+    const inf=Math.pow(1+S.inf/100,y),wg=Math.pow(1+S.wage/100,y),mf=Math.pow(1+S.mg/100,y);
+    const e0=p?S.per[p-1].ev/100:sh.EV,ev=y?e0+(P.ev/100-e0)*k0/L:sh.EV,rest=1-sh.EV,m={};for(const t in sh)m[t]=t=='EV'?ev:rest>0?sh[t]/rest*(1-ev):(1-ev)/3;
+    let gp=0,pr=0;for(const t in m){gp+=m[t]*q[t].gp;pr+=m[t]*q[t].pr}
+    const h=g=>1+Math.max(0,g-1)*S.hire/100,hr={sale:h(gU),used:h(gU),safe:h(gU),soc:h(gU),svc:h(gS),part:h(gS),gen:h((gU+gS)/2)};
+    const sc=(n,pay,k)=>(pay*(12+S.bonus)*wg+n*S.welf*inf)*hr[k];
+    const X={y,mix:m,C:0,W:0,units:0,pm:0,gr:0,rev:0,br:[],hc:zero(GK),i:{sale:0,svc:0,part:0,used:0,safe:0,fin:0,oth:0},c:{staff:0,fix:0,van:0,vb:0,vj:0,act:0},stock:0,vans:0,need:{nb:0,ren:0,van:0,once:0,stock:0,lend:0,prin:0,draw:0},dp:zero(DK)};
+    const vbU=sumv(S.vb)*inf,vjU=sumv(S.vj)*inf,ev_=n=>n>=1&&y&&y%Math.round(n)==0;let opened=0;
+    for(const b of all){if(b.y>y)continue;opened++;const C=b.t=='C',r=b.y&&b.y==y?S.nb.ramp/100:1,u=b.u*gU*r*(y?1-stress/100:1),on=C&&b.u>0?u*Math.min(1,b.on/b.u):0,pm=b.pm*gS*r,gr=b.gr*gS*r,us=C?b.used*gU*r*(y?1-stress/100:1):0,sf=C?b.safe*gU*r:0;
+      const pu=gp*mf+fin*inf+oth*inf-vbU,cnt=b.parts*12*gS*r*inf,pg=(pm*S.pm.part+gr*S.gr.part)*12*inf+cnt,lab=(pm*S.pm.lab+gr*S.gr.lab)*12*inf;
+      const G={sale:(u-on)*12*pu,svc:lab-(pm+gr)*12*vjU,part:pg,used:us*12*S.used.gp*mf,safe:sf*12*S.safeV*inf,soc:on*12*pu},D={},N={};let staff=0;
+      for(const k of GK){N[k]=b.pp.n[k]*hr[k];X.hc[k]+=N[k];const c=sc(b.pp.n[k],b.pp.p[k],k);staff+=c;D[k]=(G[k]||0)-c}
+      const pol=POL[b.t],nv=Math.max(b.van,S.van.per>0?Math.ceil(b.u*gU*(y?1-stress/100:1)/S.van.per-1e-9):0,vans[b.id]||0),cur=y?nv:b.van,vc=cur*S.van.c*12*inf,fx=b.fix*12*inf;
+      let shared=D.gen-vc-fx;for(const k of DK)if(!pol.includes(k)){shared+=D[k];D[k]=0}
+      const profit=pol.reduce((t,k)=>t+D[k],0)+shared,stk=b.stock*gS*inf;
+      if(y){const had=b.y==y?0:vans[b.id]??b.van;X.need.van+=((cur-had)+(b.y!=y&&ev_(S.van.y)?had:0))*S.van.p*inf;if(b.y==y)X.need.nb+=b.inv*inf;else X.need.ren+=((ev_(S.inv.sy)?(C?S.inv.sc:S.inv.ss):0)+(ev_(S.inv.ty)?(C?S.inv.tc:S.inv.ts):0))*inf}
+      vans[b.id]=cur;
+      const rev=u*12*pr*inf+lab+(S.pmg>0?pg/(S.pmg/100):pg)+us*12*S.used.pr*inf+sf*12*S.safeV*inf+u*12*(fin+oth)*inf;
+      X.br.push({id:b.id,name:b.name,t:b.t,prov:b.prov,y:b.y,units:u,pm,gr,rev,D,N,shared,profit,stock:stk,vans:cur,staffN:GK.reduce((t,k)=>t+N[k],0)});
+      C?X.C++:X.W++;X.units+=u;X.pm+=pm;X.gr+=gr;X.rev+=rev;X.stock+=stk;X.vans+=cur;for(const k of DK)X.dp[k]+=D[k];
+      X.i.sale+=u*12*gp*mf;X.i.fin+=u*12*fin*inf;X.i.oth+=u*12*oth*inf;X.i.svc+=lab;X.i.part+=pg;X.i.used+=G.used;X.i.safe+=G.safe;X.c.vb+=u*12*vbU;X.c.vj+=(pm+gr)*12*vjU;X.c.staff+=staff;X.c.van+=vc;X.c.fix+=fx}
+    X.bp=X.br.reduce((t,b)=>t+b.profit,0);
+    let hs=0;for(const k of GK){hs+=sc(hq.n[k],hq.p[k],k);X.hc[k]+=hq.n[k]*hr[k]}
+    const cf=sumv(S.fix)*12*inf,rt=opened/B0;X.an=S.act.reduce((t,r)=>t+r.n,0)*gA*rt;const ac=S.act.reduce((t,r)=>t+r.n*r.v,0)*gA*rt*inf;
+    X.hq=hs+cf+ac;X.c.staff+=hs;X.c.fix+=cf;X.c.act=ac;X.act=ac;
+    X.inc=Object.values(X.i).reduce((a,b)=>a+b,0);X.cost=Object.values(X.c).reduce((a,b)=>a+b,0);X.pbt=X.bp-X.hq;X.tax=Math.max(0,X.pbt)*S.tax/100;X.net=X.pbt-X.tax;
+    X.book=U0?S.own.n*X.units/U0*d.avg*inf:0;
+    if(y){X.need.once=S.once.reduce((t,r)=>t+(Math.round(r.y)==y?r.v:0),0);X.need.stock=X.stock-stock0;X.need.lend=X.book-book0;X.need.prin=y<=S.prinY?S.prin:0;X.need.draw=S.draw*inf;
+      X.cap=X.need.nb+X.need.ren+X.need.van+X.need.once;X.needT=Object.values(X.need).reduce((a,b)=>a+b,0);cap+=X.cap;needSum+=X.needT;cash+=X.net-X.needT}else X.cap=X.needT=0;
+    book0=X.book;stock0=X.stock;X.capSum=cap;X.needSum=needSum;X.cash=cash;X.must=Math.max(0,X.needT)/(1-Math.min(S.tax,95)/100);X.heads=GK.reduce((t,k)=>t+X.hc[k],0);
+    const F=X.c.staff+X.c.fix+X.c.van+X.c.act,o=X.i.svc+X.i.part+X.i.safe-X.c.vj,pu=X.units?(X.i.sale+X.i.fin+X.i.oth+X.i.used-X.c.vb)/(X.units*12):0;
+    X.be=F-o<=0?0:pu>0?(F-o)/pu/12:Infinity;X.abs=F?(X.i.svc+X.i.part-X.c.vj)/F*100:0;out.push(X)}
+  return out}
+globalThis.planCalc=calc;globalThis.planEir=eir;globalThis.planDef=DEF;
+
+/* ---------- เก็บข้อมูล ---------- */
+function fix(d,v){if(Array.isArray(d))return Array.isArray(v)?v.filter(x=>x!=null).slice(0,400).map((x,i)=>fix(typeof d[0]!='object'?(d[i]??d[0]):d[0],x)):copy(d);
+  if(typeof d=='object'){const o={};for(const k in d)o[k]=v&&typeof v=='object'&&k in v?fix(d[k],v[k]):copy(d[k]);return o}
+  if(typeof d=='number'){const n=Number(v);return Number.isFinite(n)?n:d}return String(v).slice(0,2000)}
+function up(v){ // แปลงข้อมูลจาก Version 1
+  if(v.br||!v.hwc||!v.hws)return v;const n=copy(v),U=v.hwc.n*v.hwc.u+v.hws.n*v.hws.u||1,br=[];
+  for(const[t,h]of[['C',v.hwc],['S',v.hws]])for(let i=0;i<Math.min(80,h.n);i++){const f=h.u/U;br.push(BR('b'+(br.length+1),t,`สาขา ${br.length+1}`,v.prov||'','',0,0,h.u,0,Math.round(v.pm.n*f),Math.round(v.gr.n*f),Math.round(v.counter*f),0,t=='C'&&v.hwc.n?v.used.n/v.hwc.n:0,0,0,0))}
+  n.br=br;n.staff=(v.staff||[]).map(r=>({...r,b:'HQ'}));n.nb=copy(DEF.nb);if(v.nb){n.nb.ramp=v.nb.ramp;n.nb.C.inv=v.nb.ic;n.nb.S.inv=v.nb.is}n.draw=n.prin=0;n.plan=[];
+  (v.per||[]).forEach((p,i)=>{for(const[t,c]of[['C',p.c],['S',p.w]])for(let j=1;j<=c;j++)n.plan.push({id:'p'+(n.plan.length+1),t,name:`สาขาใหม่ ${n.plan.length+1}`,prov:v.prov||'',y:[0,3,5,10][i]+Math.ceil(PLEN[i]*j/c)})});return v.sample?copy(DEF):n}
+function load(v){const o=fix(DEF,up(v));for(const k of['per','notes'])if(o[k].length!=4)o[k]=copy(DEF[k]);const seen=new Set();for(const b of[...o.br,...o.plan]){if(b.t!='C')b.t='S';b.id=b.id.replace(/[^\w]/g,'')||'x';while(seen.has(b.id))b.id+='x';seen.add(b.id)}return o}
+let S=copy(DEF),view='start',hz=3,stress=0,met='net',sel=20,bh=0,cur='b1',sb='b1',area={p:'',o:''},R,undo=null,tt,DL=null,NET=null,MAP=null;
+try{const j=localStorage.getItem(KEY);if(j)S=load(JSON.parse(j));if(localStorage.getItem(KEY+'-big'))document.documentElement.classList.add('big')}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+const get=p=>p.split('.').reduce((o,k)=>o[k],S),set=(p,v)=>{const a=p.split('.'),l=a.pop();a.reduce((o,k)=>o[k],S)[l]=v};
+const nf=(v,d=0)=>(Math.abs(v)<.5&&!d?0:v).toLocaleString('en-US',{maximumFractionDigits:d});
+const mon=v=>Math.abs(v)>=1e6?nf(v/1e6,Math.abs(v)>=1e8?0:Math.abs(v)>=1e7?1:2)+' ล้านบาท':nf(v)+' บาท',ml=v=>nf(v/1e6,2);
+const cls=v=>v<0?'bad':'good',fy=y=>`เม.ย. ${S.y1+y-1} – มี.ค. ${S.y1+y}`,nid=c=>{const n=[...S.br,...S.plan].map(b=>parseInt(b.id.slice(1))||0);return c+(Math.max(0,...n)+1)};
+const bi=()=>{let i=S.br.findIndex(b=>b.id==cur);if(i<0&&S.br.length){i=0;cur=S.br[0].id}return i};
+
+/* ---------- ชิ้นส่วนหน้าจอ ---------- */
+const num=(p,u,s,lab)=>`<div class="num"><button type="button" data-p="${p}" data-s="${-s}" aria-label="ลด ${esc(lab)}">−</button><span><input id="${p}" data-n inputmode="decimal" autocomplete="off" value="${nf(get(p),2)}" aria-label="${esc(lab)}"><i>${u}</i></span><button type="button" data-p="${p}" data-s="${s}" aria-label="เพิ่ม ${esc(lab)}">+</button></div>`;
+const F=(p,l,u,s,h='')=>`<div class="f"><label for="${p}">${l}${h&&`<small>${h}</small>`}</label>${num(p,u,s,l)}</div>`;
+const fs=(t,b,h='')=>`<fieldset><legend>${t}</legend>${h&&`<p class="mut">${h}</p>`}${b}</fieldset>`;
+const sum=a=>`<div class="sum" aria-live="polite">${a.map(([l,k])=>`<div>${l}<b data-o="${k}"></b></div>`).join('')}</div>`;
+const txt=(p,l)=>`<input class="t" id="${p}" data-t value="${esc(get(p))}" aria-label="${l}" maxlength="80">`,FT=(p,l)=>`<div class="f"><label for="${p}">${l}</label>${txt(p,l)}</div>`;
+const opts=(a,v)=>a.map(o=>{const[k,l]=Array.isArray(o)?o:[o,o];return`<option value="${esc(k)}"${k==v?' selected':''}>${esc(l)}</option>`}).join('');
+const pick=(p,l,a)=>`<label for="${p}">${l}</label><select class="t" id="${p}" data-t>${opts([...new Set([...a,get(p)])],get(p))}</select>`;
+const provs=()=>{const a=MAP?Object.keys(MAP):[...new Set([...S.br,...S.plan].map(b=>b.prov).filter(Boolean))];return a.sort((x,y)=>x.localeCompare(y,'th'))},prov=p=>`<select class="t" id="${p}" data-t data-r>${opts([['','เลือกจังหวัด'],...new Set([...provs(),...(get(p)?[get(p)]:[])])],get(p))}</select>`;
+const del=(l,i)=>`<button type="button" class="del" data-del="${l}.${i}">ลบ</button>`,add=(l,t)=>`<button type="button" class="b add" data-add="${l}">+ ${t}</button>`;
+const list=(l,u,s,t)=>S[l].map((r,i)=>`<div class="r"><div class="w5"><label for="${l}.${i}.name">รายการ</label>${txt(`${l}.${i}.name`,'ชื่อรายการ')}</div><div class="w5"><label>จำนวนเงิน</label>${num(`${l}.${i}.v`,u,s,r.name||'รายการใหม่')}</div><div class="w2 full">${del(l,i)}</div></div>`).join('')+add(l,t);
+const tabs=(v,at,hq)=>`<div class="tabs" role="group" aria-label="เลือกสาขา">${S.br.map(b=>`<button type="button" data-${at}="${b.id}" aria-pressed="${b.id==v}"><i class="${b.t}"></i>${TN[b.t]} ${esc(b.name)}</button>`).join('')}${hq?`<button type="button" data-${at}="HQ" aria-pressed="${v=='HQ'}">ส่วนกลาง</button>`:''}</div>`;
+function policy(b){const n=(people(S).by[b.id]||{n:zero(GK)}).n,A=POL[b.t],miss=A.filter(k=>!(n[k]>0));
+  return `<div class="pol"><b>${TN[b.t]} ต้องครบ ${A.length}S</b><div>${A.map(k=>{const s=SS[DK.indexOf(k)];return`<span class="${n[k]>0?'ok':'no'}">${s[1]} ${n[k]>0?nf(n[k],1)+' คน':'ยังไม่มีคน'}</span>`}).join('')}</div>${miss.length?`<p>ยังขาดพนักงาน ${miss.map(k=>SS[DK.indexOf(k)][1]).join(', ')}</p>`:`<p>มีพนักงานครบทุกงานตาม Policy</p>`}</div>`}
+
+/* ---------- แผนที่ ---------- */
+const KX=.965;
+let LM=0;const LIVE=[];
+function mapSVG(pins,o={}){if(LM&&MAP){LIVE.push({pins,o});return`<div class="map live" data-live="${LIVE.length-1}" role="region" aria-label="แผนที่สาขา ${pins.length} แห่ง"></div>`}if(!MAP)return'<div class="map wait">กำลังโหลดแผนที่</div>';
+  const at=b=>b.lat&&b.lng?[b.lng,b.lat]:MAP[b.prov]?MAP[b.prov][0]:null,P=pins.map(b=>({b,c:at(b)})).filter(x=>x.c),near=new Set([...P.map(x=>x.b.prov),...(o.prov?[o.prov]:[])]);
+  let a=97.2,b=5.5,c=105.8,d=20.6;const act=[...near].filter(n=>MAP[n]);if(act.length){a=c=b=d=null;for(const n of act)for(const r of MAP[n][1])for(let i=0;i<r.length;i+=2){const x=r[i]/100,y=r[i+1]/100;a=a==null?x:Math.min(a,x);c=c==null?x:Math.max(c,x);b=b==null?y:Math.min(b,y);d=d==null?y:Math.max(d,y)}const pad=Math.max(c-a,d-b)*.12;a-=pad;c+=pad;b-=pad;d+=pad}
+  let W=(c-a)*KX,H=d-b;const ar=1.12;if(W/H<ar){const w=H*ar;a-=(w-W)/2/KX;W=w}else{const h=W/ar;d+=(h-H)/2;H=h}
+  const X=x=>((x-a)*KX/W*100).toFixed(2),Y=y=>((d-y)/H*(100/ar)).toFixed(2),big=W<6;
+  let g=Object.entries(MAP).map(([n,[,rs]])=>`<path class="${near.has(n)?'on':''}" d="${rs.map(r=>{let s='M';for(let i=0;i<r.length;i+=2)s+=X(r[i]/100)+' '+Y(r[i+1]/100)+(i<r.length-2?'L':'Z');return s}).join('')}"/>`).join('');
+  if(big)g+=Object.entries(MAP).filter(([,[c0]])=>+X(c0[0])>4&&+X(c0[0])<96&&+Y(c0[1])>3&&+Y(c0[1])<86).map(([n,[c0]])=>`<text x="${X(c0[0])}" y="${Y(c0[1])}">${n}</text>`).join('');
+  if(o.other&&NET)g+=NET.rows.filter(r=>r.length>6&&near.has(r[2])).map(r=>`<circle class="oth" cx="${X(r[6])}" cy="${Y(r[5])}" r=".75"/>`).join('').replace(/cx="([^"]*)" cy="([^"]*)"/g,'cx="$1" cy="$2"');
+  g+=P.map(({b,c})=>`<circle class="pin ${b.t}${b.y?' new':''}${b.id==o.sel?' sel':''}" cx="${X(c[0])}" cy="${Y(c[1])}" r="${b.id==o.sel?2.9:2.1}" ${o.at?`data-${o.at}="${esc(b.id)}"`:''}><title>${TN[b.t]} ${esc(b.name)}</title></circle>`).join('');
+  return `<svg class="map" viewBox="0 0 100 ${(100/ar).toFixed(1)}" role="img" aria-label="แผนที่สาขา ${pins.length} แห่ง">${g}</svg>`}
+function liveMaps(){document.querySelectorAll('[data-live]').forEach(el=>{const{pins,o}=LIVE[el.dataset.live],m=L.map(el,{scrollWheelZoom:false}),B=[],near=new Set(pins.map(b=>b.prov));if(o.prov)near.add(o.prov);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(m);
+  const tip=t=>{const e=document.createElement('span');e.textContent=t;return e},go_=(a,b)=>{const e=document.createElement('a');e.href=gm(a+','+b);e.target='_blank';e.rel='noopener';e.textContent='เปิดใน Google Maps';return e};
+  if(o.other&&NET)NET.rows.filter(r=>r.length>6&&near.has(r[2])).forEach(r=>{const e=document.createElement('div');e.append(tip(`${TN[r[1]?'S':'C']} ${NET.own[r[0]]} ${bn(r)}`),document.createElement('br'),go_(r[5],r[6]));L.circleMarker([r[5],r[6]],{radius:5,color:'#fff',weight:1,fillColor:'#77706f',fillOpacity:.9}).bindPopup(e).addTo(m);if(o.prov==r[2])B.push([r[5],r[6]])});
+  pins.forEach(b=>{const c=b.lat&&b.lng?[b.lat,b.lng]:MAP[b.prov]?[MAP[b.prov][0][1],MAP[b.prov][0][0]]:null;if(!c)return;B.push(c);const k=L.circleMarker(c,{radius:b.id==o.sel?13:10,color:b.id==o.sel?'#ffd43b':b.y?'#1b1a1c':'#fff',weight:3,fillColor:b.y?'#ffd43b':b.t=='C'?'#d0142f':'#1b1a1c',fillOpacity:1}).bindTooltip(tip(`${TN[b.t]} ${b.name}`),{permanent:pins.length<8,direction:'top',offset:[0,-10]}).addTo(m);if(o.at)k.on('click',()=>{cur=b.id;keep()})});
+  if(o.at)m.on('contextmenu',e=>{const i=bi();if(i<0)return;change('ย้ายหมุดแล้ว',()=>{S.br[i].lat=+e.latlng.lat.toFixed(5);S.br[i].lng=+e.latlng.lng.toFixed(5);S.sample=0})});
+  B.length?m.fitBounds(B,{padding:[45,45],maxZoom:14}):m.setView([13.2,101],5)});LIVE.length=0}
+const legend=(n,o)=>`<p class="lg"><span><i class="C"></i>HWC</span><span><i class="S"></i>HWS</span>${n?'<span><i class="new"></i>สาขาที่จะเปิด</span>':''}${o&&NET?'<span><i class="oth"></i>สาขาฮอนด้าอื่น</span>':''}</p>`;
+const gm=q=>`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`,bn=r=>/สำนักงานใหญ่/.test(r[4])||!r[4]?`สำนักงานใหญ่ ${r[3]}`:r[4].replace(/^สาขา\s+/,'สาขา');
+function finder(){if(!NET)return'';const p=area.p,own=p?[...new Set(NET.rows.filter(r=>r[2]==p).map(r=>r[0]))].map(i=>[i,`${NET.own[i]} (${NET.rows.filter(r=>r[0]==i).length} สาขา)`]).sort((a,b)=>a[1].localeCompare(b[1],'th')):[],inp=NET.rows.filter(r=>r[2]==p),mine=area.o!==''?NET.rows.map((r,i)=>[r,i]).filter(([r])=>r[0]==area.o):[];
+  return fs('เลือกสาขาจากพื้นที่',`<div class="f"><label for="ar">จังหวัด</label><select class="t" id="ar">${opts([['','เลือกจังหวัด'],...provs()],p)}</select></div>
+  ${p?`<p style="margin-top:12px"><b>${esc(p)}</b> มี HWC ${inp.filter(r=>!r[1]).length} สาขา และ HWS ${inp.filter(r=>r[1]).length} สาขา</p><details style="margin-top:4px;border:0"><summary>ดูรายชื่อทุกสาขาในจังหวัดนี้</summary><ul class="ad" style="margin:0">${inp.map(r=>`<li>${TN[r[1]?'S':'C']} ${esc(NET.own[r[0]])} ${esc(bn(r))}, ${esc(r[3])}</li>`).join('')}</ul></details>
+  <div class="f"><label for="ow">ร้านของคุณ</label><select class="t" id="ow">${opts([['','เลือกชื่อร้าน'],...own],area.o)}</select></div>`:''}
+  ${mine.length?`<div class="ck">${mine.map(([r,i])=>`<label><input type="checkbox" data-ck="${i}" checked> <span>${TN[r[1]?'S':'C']} ${esc(bn(r))} <small class="mut">${esc(r[3])} ${esc(r[2])}${r.length<7?' (ไม่มีพิกัด)':''}</small></span></label>`).join('')}</div><button type="button" class="b p add" data-pull>เพิ่มสาขาที่เลือก</button>`:''}`,'รายชื่อเครือข่าย HWC และ HWS เดือนพฤศจิกายน 2569')}
+/* ---------- ขั้นตอน ---------- */
+function brEdit(){const i=bi();if(i<0)return'';const b=S.br[i],p='br.'+i+'.',C=b.t=='C';
+  return `<div class="card"><h3>${TN[b.t]} ${esc(b.name)}</h3><div class="seg" role="group" aria-label="ประเภทสาขา"><button type="button" data-ty="C" aria-pressed="${C}">HWC (6S)</button><button type="button" data-ty="S" aria-pressed="${!C}">HWS (3S)</button></div>`
+  +FT(p+'name','ชื่อสาขา')+`<div class="f"><label for="${p}prov">จังหวัด</label>${prov(p+'prov')}</div>`+FT(p+'amp','อำเภอ')
+  +`<div class="f"><label for="pin">ตำแหน่งบนแผนที่<small>วางพิกัด หรือลิงก์ยาวจาก Google Maps</small></label><div><input class="t" id="pin" value="${b.lat&&b.lng?b.lat+', '+b.lng:''}" placeholder="15.7047, 100.1372"><p id="pinm" role="status"><a href="${gm(b.lat&&b.lng?b.lat+','+b.lng:`Honda ${b.name} ${b.amp} ${b.prov}`)}" target="_blank" rel="noopener">เปิดใน Google Maps</a></p></div></div>`
+  +(S.br.length>1?`<div class="f"><label for="cpf">คัดลอกตัวเลขจากสาขาอื่น<small>รวมพนักงานด้วย</small></label><select class="t" id="cpf">${opts([['','เลือกสาขา'],...S.br.filter(x=>x.id!=b.id).map(x=>[x.id,TN[x.t]+' '+x.name])],'')}</select></div>`:'')
+  +fs('Sale ขายรถ',F(p+'u','ขายรถใหม่','คัน/เดือน',5))+fs('Service บริการ',F(p+'pm','PM เช็กระยะ','คัน/เดือน',10)+F(p+'gr','GR ซ่อมทั่วไป','คัน/เดือน',10))
+  +fs('Spare part อะไหล่',F(p+'parts','กำไรจากขายอะไหล่หน้าร้าน','บาท/เดือน',1000,'ไม่รวมอะไหล่ที่ใช้ในงาน PM และ GR')+F(p+'stock','มูลค่าสต๊อกอะไหล่','บาท',10000))
+  +(C?fs('Second hand รถมือสอง',F(p+'used','ขายรถมือสอง','คัน/เดือน',1))+fs('Safety เซฟตี้ไรดิ้ง',F(p+'safe','คนเข้าอบรม','คน/เดือน',5))+fs('Social ออนไลน์',F(p+'on','รถใหม่ที่ขายได้จากออนไลน์','คัน/เดือน',1,'เป็นส่วนหนึ่งของยอดขายรถใหม่ด้านบน')):'<p class="note">HWS ทำ 3S คือ Sale, Service และ Spare part แอปจึงไม่คิด Second hand, Safety และ Social ของสาขานี้</p>')
+  +fs('ค่าใช้จ่ายและรถขนส่ง',F(p+'fix','ค่าเช่า น้ำ ไฟ และค่าใช้จ่ายประจำ','บาท/เดือน',1000,'ไม่รวมเงินเดือน')+F(p+'van','รถขนส่ง','คัน',1))
+  +`<div id="brp"></div><button type="button" class="del" style="width:auto;margin-top:8px" data-del="br.${i}">ลบสาขานี้</button></div>`}
+const nbF=t=>{const p='nb.'+t+'.',C=t=='C';return`<details><summary>${TN[t]} ใหม่ 1 สาขา</summary>`+F(p+'inv','เงินลงทุนเปิดสาขา','บาท',100000,'ไม่รวมสต๊อกอะไหล่และรถขนส่ง')+F(p+'u','ขายรถใหม่','คัน/เดือน',5)+F(p+'pm','PM','คัน/เดือน',10)+F(p+'gr','GR','คัน/เดือน',10)+F(p+'parts','กำไรขายอะไหล่หน้าร้าน','บาท/เดือน',1000)+F(p+'stock','สต๊อกอะไหล่เริ่มต้น','บาท',10000)+(C?F(p+'used','ขายรถมือสอง','คัน/เดือน',1)+F(p+'safe','คนเข้าอบรม','คน/เดือน',5)+F(p+'on','ขายได้จากออนไลน์','คัน/เดือน',1):'')+F(p+'fix','ค่าใช้จ่ายประจำ','บาท/เดือน',1000,'ไม่รวมเงินเดือน')+F(p+'van','รถขนส่ง','คัน',1)+F(p+'sale','พนักงานขาย','คน',1)+F(p+'svc','ช่างบริการ','คน',1)+F(p+'part','พนักงานอะไหล่','คน',1)+(C?F(p+'nused','พนักงานมือสอง','คน',1)+F(p+'nsafe','พนักงานเซฟตี้','คน',1)+F(p+'nsoc','พนักงาน Social','คน',1):'')+F(p+'gen','ผู้จัดการ ต้อนรับ และอื่นๆ','คน',1)+'</details>'};
+const STEPS=[
+['branch','สาขา','ร้านของคุณมีสาขาอะไรบ้าง','เลือกสาขาจากพื้นที่ แล้วกรอกตัวเลขของแต่ละสาขา',()=>
+ fs('ข้อมูลร้าน',FT('shop','ชื่อร้าน')+F('y1','ปีแรกของแผน','พ.ศ.',1,'เริ่มเดือนเมษายนของปีนี้'))+finder()
+ +fs(`สาขาในแผน ${S.br.length} สาขา`,`<p>HWC ${S.br.filter(b=>b.t=='C').length} สาขา และ HWS ${S.br.filter(b=>b.t=='S').length} สาขา</p><div class="mapw"><div>${mapSVG(S.br,{sel:(bi(),cur),at:'b',other:1,prov:area.p})}${legend(0,1)}${LM?'<p class="mut"><small>กดค้างหรือคลิกขวาบนแผนที่ เพื่อย้ายหมุดของสาขาที่เลือก</small></p>':''}</div><div>${tabs(cur,'b')}<div class="row"><button type="button" class="b add" data-addb="C">+ เพิ่ม HWC เอง</button><button type="button" class="b add" data-addb="S">+ เพิ่ม HWS เอง</button></div></div></div>`)
+ +brEdit()+sum([['ขายรวมทุกสาขาต่อเดือน','u0'],['กำไรสาขานี้ต่อเดือน','bp']])],
+['sales','ขายรถ','ขายรถแต่ละแบบเท่าไร','ใส่ตัวเลขรวมทุกสาขา แอปใช้สัดส่วนนี้กับทุกสาขา',()=>
+ Object.keys(TY).map(k=>fs(`${k} ${TY[k]}`,F(`mix.${k}.q`,'ขายเดือนละ','คัน',1)+F(`mix.${k}.gp`,'กำไรเฉลี่ยต่อคัน','บาท',100,'ก่อนหักค่าใช้จ่ายของร้าน')+F(`mix.${k}.pr`,'ราคาขายเฉลี่ย','บาท',1000))).join('')+'<div id="mixw"></div>'+sum([['กำไรเฉลี่ยต่อคัน','gpu'],['กำไรจากขายรถต่อเดือน','sales0']])],
+['service','บริการ','งานบริการและอะไหล่','ใส่ค่าแรงและกำไรอะไหล่ต่อรถ 1 คัน จำนวนรถเข้าศูนย์ใส่ไว้ในแต่ละสาขาแล้ว',()=>
+ fs('PM เช็กระยะ',F('pm.lab','ค่าแรงเฉลี่ยต่อคัน','บาท',10)+F('pm.part','กำไรอะไหล่และน้ำมันเครื่องต่อคัน','บาท',10,'ใส่เฉพาะกำไร ไม่ใช่ยอดขาย'))
+ +fs('GR ซ่อมทั่วไป',F('gr.lab','ค่าแรงเฉลี่ยต่อคัน','บาท',10)+F('gr.part','กำไรอะไหล่ต่อคัน','บาท',10,'ใส่เฉพาะกำไร ไม่ใช่ยอดขาย'))
+ +fs('อะไหล่',F('pmg','กำไรอะไหล่คิดเป็นกี่ % ของราคาขาย','%',1,'ใช้คำนวณรายได้จากการขายอะไหล่'))+sum([['รถเข้าศูนย์ต่อเดือน','job0'],['กำไรบริการและอะไหล่ต่อเดือน','svc0'],['ครอบคลุมค่าใช้จ่ายประจำ','abs0']])],
+['income','รายได้อื่น','สินเชื่อและรายได้อื่น','ใส่ตัวเลขรวมทุกสาขา ถ้าร้านไม่มีรายการไหน ใส่ 0 ได้เลย',()=>
+ fs('ร้านจัดสินเชื่อเอง (เช่าซื้อ)',F('own.n','จัดเองเดือนละ','คัน',1)+F('own.price','ราคารถเฉลี่ย','บาท',1000)+F('own.down','เงินดาวน์','%',5)+F('own.rate','ดอกเบี้ยคงที่ต่อเดือน','%',.1,'เช่น 0.9% ต่อเดือน')+F('own.term','ผ่อนกี่งวด','เดือน',6)+F('own.bad','หนี้เสียของยอดจัด','%',1,'คาดว่าเก็บเงินไม่ได้ หลังยึดรถมาขายแล้ว')+F('own.cof','ต้นทุนเงินที่ใช้ปล่อยสินเชื่อ','%/ปี',.5,'ดอกเบี้ยที่ร้านจ่ายให้ธนาคาร')
+ +`<div class="note"><b>คิดเป็นเงินต่อสัญญา</b><br>ยอดจัด <b data-o="dF"></b> ค่างวด <b data-o="dP"></b><br>ดอกเบี้ยรับ <b data-o="dI"></b> หักหนี้เสีย <b data-o="dB"></b> หักต้นทุนเงิน <b data-o="dC"></b><br>เหลือกำไรต่อสัญญา <b data-o="dN"></b><br>เงินของร้านที่ค้างอยู่กับลูกหนี้ ประมาณ <b data-o="dK"></b></div>
+ <p style="margin-top:16px"><b>เพดานดอกเบี้ยที่แท้จริงที่ใช้กับร้านคุณ</b></p><div class="seg">${[23,15,10].map(c=>`<button type="button" data-cap="${c}" aria-pressed="${S.own.cap==c}">${c}% ต่อปี</button>`).join('')}</div><div id="capw"></div>
+ <p class="mut" style="margin-top:12px"><small>เพดานรถจักรยานยนต์กำลังเปลี่ยน ประกาศ สคบ. ฉบับใหม่ลดจาก 23% เหลือ 10% (รถใหม่) และ 15% (รถใช้แล้ว) มีผล 13 ม.ค. 2570 ส่วนร้านที่เป็นนิติบุคคลอยู่ใต้เกณฑ์ธนาคารแห่งประเทศไทย ซึ่งเอกสารเดือน พ.ย. 2569 ยังระบุ 23% โปรดตรวจกับผู้ทำบัญชีหรือที่ปรึกษากฎหมายก่อนตั้งอัตรา</small></p>`)
+ +fs('ค่าคอมมิชชั่นจากบริษัทไฟแนนซ์',F('fcom.n','ส่งไฟแนนซ์เดือนละ','คัน',5)+F('fcom.v','ได้ค่าคอมต่อคัน','บาท',100))
+ +fs('รถมือสอง',F('used.gp','กำไรเฉลี่ยต่อคัน','บาท',500)+F('used.pr','ราคาขายเฉลี่ย','บาท',1000))+fs('เซฟตี้ไรดิ้ง',F('safeV','รายได้ต่อคนที่เข้าอบรม','บาท',10,'หักค่าวิทยากรและเอกสารแล้ว'))
+ +fs('รายได้อื่นๆ ต่อเดือน',list('other','บาท/เดือน',1000,'เพิ่มรายได้'),'ใส่เฉพาะกำไรที่เหลือหลังหักต้นทุน')+sum([['กำไรสินเชื่อจัดเองต่อเดือน','own0'],['รายได้อื่นทั้งหมดต่อเดือน','oth0']])],
+['staff','พนักงาน','พนักงานแต่ละสาขา','เลือกสาขา แล้วใส่จำนวนคนและเงินเดือนของแต่ละระดับ',()=>{if(sb!='HQ'&&!S.br.some(b=>b.id==sb))sb=S.br[0]?S.br[0].id:'HQ';const b=S.br.find(b=>b.id==sb);
+ return tabs(sb,'sb',1)+(b?`<div id="pol">${policy(b)}</div>`:'<p class="note">ส่วนกลางคือคนที่ดูแลทุกสาขา เช่น บัญชี</p>')
+ +S.staff.map((r,i)=>r.b!=sb?'':`<div class="r"><div>${pick(`staff.${i}.role`,'งาน',ROLE)}</div><div class="w2">${pick(`staff.${i}.lv`,'ระดับ',LV)}</div><div><label>จำนวน</label>${num(`staff.${i}.n`,'คน',1,r.role+' '+r.lv+' จำนวน')}</div><div><label>เงินเดือนต่อคน</label>${num(`staff.${i}.pay`,'บาท',500,r.role+' '+r.lv+' เงินเดือน')}</div><div class="full" style="grid-column-end:-1;grid-column-start:auto">${del('staff',i)}</div></div>`).join('')+add('staff','เพิ่มพนักงานที่นี่')
+ +fs('โบนัสและสวัสดิการทุกคน',F('bonus','โบนัสประจำปี','เดือน',.5,'คิดเป็นกี่เท่าของเงินเดือน')+F('welf','สวัสดิการประจำปีต่อคน','บาท/ปี',1000,'ประกันสังคมส่วนนายจ้าง ชุดพนักงาน ท่องเที่ยว ประกันกลุ่ม'))+sum([['ที่นี่มีพนักงาน','hb'],['ทุกสาขารวม','heads'],['เงินเดือนรวมต่อเดือน','pay0']])}],
+['cost','ค่าใช้จ่าย','ค่าใช้จ่ายของร้าน','ค่าเช่าและน้ำไฟของแต่ละสาขาใส่ไว้ในขั้นที่ 1 แล้ว',()=>
+ fs('ค่าใช้จ่ายประจำส่วนกลาง (Fixed cost)',list('fix','บาท/เดือน',1000,'เพิ่มค่าใช้จ่ายประจำ'),'ค่าใช้จ่ายที่ใช้ร่วมกันทุกสาขา')
+ +fs('ค่าใช้จ่ายต่อรถที่ขาย 1 คัน (Variable cost)',list('vb','บาท/คัน',50,'เพิ่มค่าใช้จ่ายต่อคัน'),'ยิ่งขายมาก ยิ่งจ่ายมาก')
+ +fs('ค่าใช้จ่ายต่องานบริการ 1 คัน',list('vj','บาท/คัน',5,'เพิ่มค่าใช้จ่ายงานบริการ'))+sum([['ค่าใช้จ่ายประจำทุกสาขาต่อเดือน','fix0'],['ค่าใช้จ่ายตามจำนวนคันต่อเดือน','var0']])],
+['invest','กิจกรรมและลงทุน','กิจกรรม รถขนส่ง และเงินลงทุน','ใส่ว่าปีหนึ่งจัดกี่ครั้ง ครั้งละเท่าไร และจะลงทุนเมื่อไร',()=>
+ fs('กิจกรรม Event และช่วยเหลือสังคม',S.act.map((r,i)=>`<div class="r"><div class="w4 full"><label for="act.${i}.name">กิจกรรม</label>${txt(`act.${i}.name`,'ชื่อกิจกรรม')}</div><div><label>ปีละกี่ครั้ง</label>${num(`act.${i}.n`,'ครั้ง',1,(r.name||'กิจกรรม')+' จำนวนครั้ง')}</div><div><label>งบต่อครั้ง</label>${num(`act.${i}.v`,'บาท',1000,(r.name||'กิจกรรม')+' งบต่อครั้ง')}</div><div class="w2 full">${del('act',i)}</div></div>`).join('')+add('act','เพิ่มกิจกรรม'))
+ +fs('รถขนส่ง',F('van.per','รถขนส่ง 1 คัน รองรับยอดขาย','คัน/เดือน',5,'ถ้าขายเกินนี้ แอปจะเพิ่มรถขนส่งให้')+F('van.p','ราคารถขนส่งต่อคัน','บาท',10000)+F('van.y','เปลี่ยนรถใหม่ทุกกี่ปี','ปี',1)+F('van.c','ค่าน้ำมัน ประกัน และซ่อมต่อคัน','บาท/เดือน',500))
+ +fs('ปรับปรุงโชว์รูม',F('inv.sc','งบต่อสาขา HWC','บาท',100000)+F('inv.ss','งบต่อสาขา HWS','บาท',50000)+F('inv.sy','ทำใหม่ทุกกี่ปี','ปี',1))
+ +fs('เครื่องมือและศูนย์บริการ',F('inv.tc','งบต่อสาขา HWC','บาท',50000)+F('inv.ts','งบต่อสาขา HWS','บาท',10000)+F('inv.ty','เปลี่ยนทุกกี่ปี','ปี',1))
+ +fs('ลงทุนครั้งเดียว',S.once.map((r,i)=>`<div class="r"><div class="w4 full"><label for="once.${i}.name">รายการ</label>${txt(`once.${i}.name`,'ชื่อรายการลงทุน')}</div><div><label>จำนวนเงิน</label>${num(`once.${i}.v`,'บาท',50000,(r.name||'ลงทุน')+' จำนวนเงิน')}</div><div><label>จ่ายในปีที่</label>${num(`once.${i}.y`,'ของแผน',1,(r.name||'ลงทุน')+' ปีที่จ่าย')}</div><div class="w2 full">${del('once',i)}</div></div>`).join('')+add('once','เพิ่มรายการลงทุน'))
+ +fs('สาขาใหม่ 1 สาขา ต้องมีอะไรบ้าง',nbF('C')+nbF('S')+F('nb.ramp','ปีแรกทำยอดได้กี่ % ของเป้า','%',5),'ใช้กับสาขาที่จะเปิดในขั้นที่ 8')+sum([['กิจกรรมต่อปี','an0'],['งบกิจกรรมต่อปี','act0']])],
+['goal','เป้าหมาย','อยากให้ร้านโตแค่ไหน','วางแผนเปิดสาขา แล้วเลือกว่าแต่ละสาขาจะโตปีละเท่าไร',()=>
+ fs('สาขาที่จะเปิดเพิ่ม',`<div class="mapw"><div>${mapSVG([...S.br,...S.plan])}${legend(1)}</div><div>${S.plan.map((r,i)=>`<div class="r pl"><div class="full">${`<label for="plan.${i}.t">ประเภท</label><select class="t" id="plan.${i}.t" data-t data-r>${opts([['C','HWC (6S)'],['S','HWS (3S)']],r.t)}</select>`}</div><div class="full"><label for="plan.${i}.name">ชื่อสาขา</label>${txt(`plan.${i}.name`,'ชื่อสาขาใหม่')}</div><div class="full"><label for="plan.${i}.prov">จังหวัด</label>${prov(`plan.${i}.prov`)}</div><div class="full yr"><label>เปิดในปีที่</label>${num(`plan.${i}.y`,'ของแผน',1,r.name+' ปีที่เปิด')}</div><div class="full">${del('plan',i)}</div></div>`).join('')}<div class="row"><button type="button" class="b add" data-addp="C">+ เปิด HWC</button><button type="button" class="b add" data-addp="S">+ เปิด HWS</button></div></div></div>`)
+ +fs('การเติบโตของแต่ละสาขา',`<div class="seg">${Object.keys(PRE).map(k=>`<button type="button" data-pre="${k}" aria-pressed="${PRE[k].every((a,i)=>a.every((v,j)=>S.per[i][PK[j]]==v))}">${k}</button>`).join('')}</div><div class="pers">`
+ +PNM.map((n,i)=>fs(n,F(`per.${i}.g`,'ยอดขายต่อสาขาโตปีละ','%',1,'ใส่เครื่องหมายลบได้ ถ้าคิดว่าจะลดลง')+F(`per.${i}.s`,'งานบริการและอะไหล่โตปีละ','%',1)+F(`per.${i}.ev`,'สัดส่วน EV เมื่อจบช่วงนี้','% ของยอดขาย',5)+F(`per.${i}.a`,'จัดกิจกรรมเพิ่มปีละ','%',1))).join('')+'</div>')
+ +fs('เงินของร้าน',F('cash','เงินสดตอนเริ่มแผน','บาท',100000)+F('draw','เงินที่เจ้าของถอนใช้','บาท/ปี',100000)+F('prin','ผ่อนเงินต้นเงินกู้','บาท/ปี',10000)+F('prinY','ผ่อนอีกกี่ปี','ปี',1))
+ +`<details><summary>การเพิ่มคน ค่าเงิน และภาษี</summary>`+F('hire','เพิ่มคนตามงานที่โต','%',10,'50% หมายถึง ถ้างานต่อสาขาโต 10% คนเพิ่ม 5%')+F('inf','ของแพงขึ้นปีละ','%',.5)+F('wage','ขึ้นเงินเดือนปีละ','%',.5)+F('mg','กำไรต่อคันเพิ่มปีละ','%',.5)+F('tax','ภาษีเงินได้ของร้าน','%',5,'นิติบุคคลทั่วไป 20% ร้านเล็กหรือบุคคลธรรมดาอาจต่างจากนี้')+'</details>']];
+const IDS=['start',...STEPS.map(s=>s[0]),'result'];
+
+/* ---------- ตัวเลขสด ---------- */
+function live(){R=calc(S,view=='result'?stress:0);const a=R[0],d=deal(S.own),u=a.units,Q=Object.values(S.mix).reduce((t,m)=>t+m.q,0),ppl=people(S),bb=a.br.find(b=>b.id==cur),cnt=o=>o?GK.reduce((t,k)=>t+o.n[k],0):0;
+  const v={u0:nf(u)+' คัน',bp:bb?mon(bb.profit/12):'ไม่มีสาขา',gpu:nf(u?a.i.sale/12/u:0)+' บาท',sales0:mon(a.i.sale/12),job0:nf(a.pm+a.gr)+' คัน',svc0:mon((a.i.svc+a.i.part)/12),abs0:nf(a.abs)+'%',dF:mon(d.F),dP:mon(d.pay),dI:mon(d.int),dB:mon(d.bad),dC:mon(d.cost),dN:mon(d.net),dK:mon(a.book),own0:mon(u?S.own.n*d.net:0),oth0:mon((a.i.fin+a.i.used+a.i.oth+a.i.safe)/12),hb:nf(cnt(ppl.by[sb]),1)+' คน',heads:nf(a.heads,1)+' คน',pay0:mon(S.staff.reduce((t,r)=>t+r.n*r.pay,0)),fix0:mon((a.c.fix+a.c.van)/12),var0:mon((a.c.vb+a.c.vj)/12),an0:nf(a.an)+' ครั้ง',act0:mon(a.act)};
+  document.querySelectorAll('[data-o]').forEach(e=>e.textContent=v[e.dataset.o]);
+  const w=$('mixw');if(w){const off=Math.abs(Q-u)>.5;w.innerHTML=off?`<div class="warn"><b>ยอดรวมยังไม่ตรงกัน</b><br>แยกตามแบบรถรวมได้ ${nf(Q,1)} คัน แต่ยอดรวมทุกสาขาคือ ${nf(u,1)} คัน แอปใช้ยอดของสาขาเป็นหลัก${Q&&u?'<br><button type="button" class="b add" data-fit>ปรับจำนวนให้ตรงกับยอดสาขา</button>':''}</div>`:''}
+  const c=$('capw');if(c)c.innerHTML=d.eir>S.own.cap+.005?`<div class="warn"><b>ดอกเบี้ยเกินเพดาน</b><br>ดอกเบี้ยคงที่ ${nf(S.own.rate,2)}% ต่อเดือน เท่ากับดอกเบี้ยที่แท้จริง ${nf(d.eir,1)}% ต่อปี เกินเพดาน ${S.own.cap}%</div>`:`<p style="margin-top:12px">ดอกเบี้ยที่แท้จริงของร้านคือ <b>${nf(d.eir,1)}% ต่อปี</b> ไม่เกินเพดานที่เลือก</p>`;
+  const pl=$('pol'),b=S.br.find(b=>b.id==sb);if(pl&&b)pl.innerHTML=policy(b);const bp=$('brp'),b2=S.br.find(b=>b.id==cur);if(bp&&b2)bp.innerHTML=policy(b2)+'<button type="button" class="b add" data-tostaff>ใส่พนักงานสาขานี้</button>';
+  const f=$('fv');f.textContent=mon(a.pbt/12);f.className=cls(a.pbt);$('fl').textContent=a.pbt<0?'ขาดทุนต่อเดือนตอนนี้':'กำไรร้านต่อเดือนตอนนี้';
+  $('brand').textContent=S.shop?`แผนธุรกิจ ${S.shop}`:'แผนธุรกิจร้าน 20 ปี'}
+/* ---------- หน้าแรก ---------- */
+function start(){R=calc(S);const mx=Math.max(1,...HOR.map(h=>R[h[2]].cash));
+  return `<div class="hero"><div class="w"><h1>วางแผนร้านให้ไกลถึง 20 ปี</h1><p>เลือกสาขา กรอกตัวเลขวันนี้ 8 ขั้น แล้วดูว่าอีก 3, 5, 10 และ 20 ปี แต่ละสาขาต้องทำเงินเท่าไร</p><div class="row"><button class="b y" data-go="branch">${S.sample?'เริ่มกรอกข้อมูลร้าน':'กรอกข้อมูลต่อ'}</button><button class="b o" data-go="result">${S.sample?'ดูแผนตัวอย่าง':'ดูผลแผน'}</button></div>
+  <div class="stairs">${HOR.map((h,i)=>`<button data-h="${i}"><span>${h[1]}</span><b>${h[0]}</b><span>เงินสดสะสม<br>${mon(R[h[2]].cash)}</span><i style="height:${Math.max(0,R[h[2]].cash/mx*46)}%"></i></button>`).join('')}</div></div></div>
+  <div class="w step"><p>${S.sample?'ตัวเลขที่เห็นตอนนี้เป็นตัวอย่างสมมติ ไม่ใช่ค่าเฉลี่ยของร้านฮอนด้า กรอกทับได้ทุกช่อง':'แอปจำตัวเลขที่กรอกไว้ในเครื่องนี้แล้ว กลับมาทำต่อเมื่อไรก็ได้'}</p><div class="row" style="margin-top:16px"><button class="b" data-clear>ล้างตัวเลขเป็น 0 ทั้งหมด</button>${S.sample?'':'<button class="b" data-demo>ใช้ตัวเลขตัวอย่าง</button>'}</div></div>`}
+/* ---------- ผลลัพธ์ ---------- */
+function advice(){const a=R[0],n=HOR[hz][2],A=[],t=R.slice(1,n+1),low=t.reduce((m,x)=>x.cash<m.cash?x:m);
+  A.push(a.be===Infinity?'ตอนนี้ขายรถเพิ่มก็ยังไม่คุ้มทุน เพราะค่าใช้จ่ายต่อคันสูงกว่ากำไรต่อคัน ควรแก้เรื่องนี้ก่อน':a.be<=0?'งานบริการจ่ายค่าใช้จ่ายประจำได้หมดแล้ว กำไรจากขายรถเป็นกำไรเพิ่มทั้งหมด':a.units>=a.be?`จุดคุ้มทุนอยู่ที่เดือนละ ${nf(Math.ceil(a.be))} คัน ตอนนี้ขาย ${nf(a.units)} คัน ยอดขายลดลงได้อีก ${nf((1-a.be/a.units)*100)}% ก่อนเริ่มขาดทุน`:`จุดคุ้มทุนอยู่ที่เดือนละ ${nf(Math.ceil(a.be))} คัน ตอนนี้ขาย ${nf(a.units)} คัน ต้องขายเพิ่มอีก ${nf(Math.ceil(a.be-a.units))} คัน หรือลดค่าใช้จ่าย`);
+  const loss=a.br.filter(b=>b.profit<0);if(loss.length)A.push(`สาขาที่ขาดทุนตอนนี้คือ ${loss.map(b=>`${TN[b.t]} ${b.name} (เดือนละ ${mon(-b.profit/12)})`).join(', ')}`);
+  const pp=people(S).by,ms=S.br.map(b=>[b,POL[b.t].filter(k=>!((pp[b.id]||{n:{}}).n[k]>0))]).filter(x=>x[1].length);A.push(ms.length?`สาขาที่ยังขาดคนตาม Policy: ${ms.map(([b,m])=>`${TN[b.t]} ${b.name} ขาด ${m.map(k=>SS[DK.indexOf(k)][1]).join(', ')}`).join(' / ')}`:'ทุกสาขามีพนักงานครบตาม Policy 6S และ 3S');
+  A.push(`กำไรจากบริการและอะไหล่ครอบคลุมค่าใช้จ่ายประจำ ${nf(a.abs)}% ในวันนี้ และ ${nf(R[n].abs)}% ในปีที่ ${n} ยิ่งสูง ร้านยิ่งทนช่วงรถขายไม่ดีได้`);
+  if(low.cash<0)A.push(`เงินสดจะติดลบ ต่ำสุดในปีที่ ${low.y} ประมาณ ${mon(-low.cash)} ควรเตรียมวงเงินกู้ เลื่อนการลงทุน หรือชะลอการเปิดสาขา`);else A.push(`เงินสดไม่ติดลบเลยใน ${n} ปี จุดต่ำสุดคือปีที่ ${low.y} เหลือ ${mon(low.cash)}`);
+  if(S.own.n>0){A.push(`ร้านจัดสินเชื่อเองทำให้มีเงินค้างอยู่กับลูกหนี้ประมาณ ${mon(R[n].book)} ในปีที่ ${n} ต้องมีเงินหมุนพอ`);if(deal(S.own).eir>S.own.cap+.005)A.push(`ดอกเบี้ยที่แท้จริงของสินเชื่อจัดเองเกินเพดาน ${S.own.cap}% ที่เลือกไว้ รายได้ส่วนนี้ในแผนจึงอาจสูงเกินจริง`)}
+  return A}
+const MET={net:['กำไรต่อปี','net'],cash:['เงินสดสะสม','cash'],needT:['เงินที่ต้องใช้ต่อปี','needT'],units:['รถที่ขายต่อเดือน','units']};
+const COLS=[0,3,5,10,20],NEED={nb:'เปิดสาขาใหม่',ren:'ปรับปรุงโชว์รูมและเครื่องมือ',van:'ซื้อรถขนส่ง',once:'ลงทุนครั้งเดียว',stock:'เพิ่มสต๊อกอะไหล่',lend:'ปล่อยสินเชื่อเพิ่ม',prin:'ผ่อนเงินต้นเงินกู้',draw:'เจ้าของถอนใช้'};
+const TB=[['h','สาขา'],['HWC (6S)',x=>x.C,'สาขา'],['HWS (3S)',x=>x.W,'สาขา'],['h','งานต่อเดือน'],['ขายรถ',x=>x.units,'คัน'],['ในนั้นเป็น EV',x=>x.units*x.mix.EV,'คัน'],['PM',x=>x.pm,'คัน'],['GR',x=>x.gr,'คัน'],['h','พนักงาน'],...GK.map(k=>[k=='gen'?'อื่นๆ':DN[k],x=>x.hc[k],'คน']),['รวมทุกคน',x=>x.heads,'คน'],['h','ของที่ต้องมี'],['สต๊อกอะไหล่',x=>x.stock,'฿'],['รถขนส่ง',x=>x.vans,'คัน'],['h','เงินต่อปี'],['รายได้',x=>x.rev,'฿'],['ค่าใช้จ่ายดำเนินงาน',x=>x.cost,'฿'],['กำไรหลังภาษี',x=>x.net,'฿'],['h','เงินสะสม'],['ลงทุนสะสม',x=>x.capSum,'฿'],['เงินสดสะสม',x=>x.cash,'฿']];
+function change5(n){return`<div class="scroll"><table class="cmp"><thead><tr><th></th>${COLS.map((c,i)=>`<th class="${c==n?'hi':''}">${c?c+' ปี':'วันนี้'}<small>${c?HOR[i-1][3]:'ปัจจุบัน'}</small></th>`).join('')}</tr></thead><tbody>${TB.map(t=>t[0]=='h'?`<tr class="gh"><td>${t[1]}</td><td colspan="5"></td></tr>`:`<tr><td>${t[0]}</td>${COLS.map((c,i)=>{const f=v=>t[2]=='฿'?v/1e6:Math.round(v),v=f(t[1](R[c])),p=i?v-f(t[1](R[COLS[i-1]])):0,s=x=>t[2]=='฿'?nf(x,2):nf(x);return`<td class="${c==n?'hi':''}">${s(v)}${t[2]=='฿'?' ล้าน':' '+t[2]}${i?`<small class="${Math.abs(p)<.005?'mut':cls(p)}">${Math.abs(p)<.005?'เท่าเดิม':(p>0?'+':'−')+s(Math.abs(p))}</small>`:''}</td>`}).join('')}</tr>`).join('')}</tbody></table></div>`}
+function money(){const x=R[sel],tot=x.needT,req=x.must+x.hq,pos=x.br.reduce((t,b)=>t+Math.max(0,b.profit),0),m=Math.max(1,...Object.values(x.need).map(Math.abs)),gap=x.pbt-x.must;
+  return `<div class="ystep np"><button class="b" data-yy="-1" ${sel<=1?'disabled':''}>ปีก่อน</button><label for="yy"><select class="t" id="yy" aria-label="เลือกปี">${R.slice(1).map(r=>`<option value="${r.y}"${r.y==sel?' selected':''}>ปีที่ ${r.y} (${S.y1+r.y-1}/${S.y1+r.y})</option>`).join('')}</select></label><button class="b" data-yy="1" ${sel>=20?'disabled':''}>ปีถัดไป</button></div>
+  <div class="sum"><div>ปีที่ ${sel} ต้องใช้เงิน<b>${mon(tot)}</b></div><div>ต้องทำกำไรก่อนภาษีอย่างน้อย<b>${mon(x.must)}</b></div><div>แผนทำกำไรก่อนภาษีได้<b>${mon(x.pbt)}</b></div></div>
+  <p style="margin-top:12px">${gap>=0?`แผนนี้ทำเงินได้พอ เกินที่ต้องใช้ ${mon(gap)}`:`<b class="bad">ยังขาดกำไรอีก ${mon(-gap)}</b> ส่วนที่ขาดต้องใช้เงินสดเดิมหรือกู้เพิ่ม`} สิ้นปีมีเงินสด ${mon(x.cash)}</p>
+  <h3 style="margin-top:20px">เงินใช้ไปกับอะไร</h3>${Object.entries(x.need).filter(e=>Math.abs(e[1])>.5).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div class="hb c"><span>${NEED[k]}</span><div><i style="width:${Math.abs(v)/m*100}%"></i></div><b>${mon(v)}</b></div>`).join('')||'<p>ปีนี้ไม่มีรายการที่ต้องใช้เงินเพิ่ม</p>'}
+  <h3 style="margin-top:22px">แต่ละสาขาต้องทำกำไรเท่าไร</h3><p class="mut">รวมส่วนที่ต้องช่วยจ่ายส่วนกลาง ${mon(x.hq)} แบ่งเป้าตามกำไรที่แต่ละสาขาทำได้</p>
+  <div class="scroll"><table><thead><tr><th>สาขา</th><th>ต้องทำอย่างน้อย</th><th>แผนทำได้</th><th>เกินหรือขาด</th></tr></thead><tbody>${x.br.map(b=>{const q=pos?req*Math.max(0,b.profit)/pos:req/(x.br.length||1),g=b.profit-q;return`<tr><td>${TN[b.t]} ${esc(b.name)}${b.y==sel?' (เปิดปีนี้)':''}</td><td>${ml(q)} ล้าน</td><td>${ml(b.profit)} ล้าน</td><td class="${cls(g)}">${g<0?'ขาด':'เกิน'} ${ml(Math.abs(g))} ล้าน</td></tr>`}).join('')}<tr class="tt"><td>รวม</td><td>${ml(req)} ล้าน</td><td>${ml(x.bp)} ล้าน</td><td class="${cls(x.bp-req)}">${x.bp<req?'ขาด':'เกิน'} ${ml(Math.abs(x.bp-req))} ล้าน</td></tr></tbody></table></div>
+  <details><summary>ดูครบทั้ง 20 ปี</summary><div class="scroll"><table><thead><tr><th>ปี</th><th>ต้องใช้เงิน</th><th>ต้องทำกำไรก่อนภาษี</th><th>แผนทำได้</th><th>เงินสดสิ้นปี</th></tr></thead><tbody>${R.slice(1).map(r=>`<tr><td>ปีที่ ${r.y}</td><td>${ml(r.needT)}</td><td>${ml(r.must)}</td><td class="${cls(r.pbt-r.must)}">${ml(r.pbt)}</td><td class="${r.cash<0?'bad':''}">${ml(r.cash)}</td></tr>`).join('')}</tbody></table></div><p class="mut"><small>หน่วยเป็นล้านบาท</small></p></details>`}
+function branches(){const n=COLS[bh],x=R[n],c=v=>`<td class="${v<0?'bad':''}">${ml(v)}</td>`;
+  return `<div class="seg np" role="group" aria-label="เลือกช่วงเวลา">${COLS.map((y,i)=>`<button data-bh="${i}" aria-pressed="${bh==i}">${y?y+' ปี':'วันนี้'}</button>`).join('')}</div>
+  <div class="mapw"><div>${mapSVG(x.br.map(b=>({...(S.br.find(o=>o.id==b.id)||{lat:0,lng:0}),...b})))}${legend(n>0)}</div><div><p class="big2">${x.C} HWC และ ${x.W} HWS</p><p>รายได้รวมปีละ ${mon(x.rev)}</p><p>กำไรทุกสาขารวม ${mon(x.bp)}</p><p>หักส่วนกลาง ${mon(x.hq)}</p><p><b>เหลือกำไรก่อนภาษี <span class="${cls(x.pbt)}">${mon(x.pbt)}</span></b></p></div></div>
+  <div class="scroll"><table><thead><tr><th>สาขา</th><th>รายได้</th>${SS.map(s=>`<th>${s[1]}</th>`).join('')}<th>ค่าใช้จ่ายร่วมของสาขา</th><th class="hi">กำไรสาขา</th></tr></thead><tbody>${x.br.map(b=>`<tr><td>${TN[b.t]} ${esc(b.name)}</td>${c(b.rev)}${DK.map(k=>POL[b.t].includes(k)?c(b.D[k]):'<td class="mut">ไม่มี</td>').join('')}${c(b.shared)}<td class="hi ${b.profit<0?'bad':''}"><b>${ml(b.profit)}</b></td></tr>`).join('')}<tr class="tt"><td>รวม</td>${c(x.rev)}${DK.map(k=>c(x.dp[k])).join('')}${c(x.br.reduce((t,b)=>t+b.shared,0))}<td class="hi"><b>${ml(x.bp)}</b></td></tr></tbody></table></div>
+  <p class="mut" style="margin-top:8px"><small>หน่วยเป็นล้านบาทต่อปี กำไรแต่ละ S หักเงินเดือนพนักงานของงานนั้นแล้ว ค่าใช้จ่ายร่วมคือผู้จัดการ ต้อนรับ ค่าเช่า น้ำไฟ และรถขนส่ง Social คือกำไรจากรถที่ขายได้ผ่านออนไลน์ จึงไม่นับซ้ำใน Sale</small></p>`}
+function result(){R=calc(S,stress);const n=HOR[hz][2],x=R[n],key=MET[met][1],vs=R.slice(1).map(r=>r[key]),hi=Math.max(0,...vs),lo=Math.min(0,...vs),sp=hi-lo||1,z=-lo/sp*100,s=R[sel],b=x;
+  const inc=[['ขายรถใหม่',b.i.sale],['ค่าแรงบริการ',b.i.svc],['อะไหล่',b.i.part],['สินเชื่อและค่าคอมไฟแนนซ์',b.i.fin],['รถมือสอง',b.i.used],['เซฟตี้ไรดิ้ง',b.i.safe],['รายได้อื่น',b.i.oth]],co=[['พนักงาน โบนัส สวัสดิการ',b.c.staff],['ค่าใช้จ่ายประจำ',b.c.fix],['รถขนส่ง',b.c.van],['ตามจำนวนรถที่ขาย',b.c.vb],['ตามงานบริการ',b.c.vj],['กิจกรรมและสังคม',b.c.act],['ภาษี',b.tax]],m=Math.max(1,...inc.concat(co).map(r=>Math.abs(r[1])));
+  const hb=(a,c)=>a.filter(r=>Math.abs(r[1])>.5).sort((p,q)=>q[1]-p[1]).map(r=>`<div class="hb ${c||r[1]<0?'c':''}"><span>${r[0]}</span><div><i style="width:${Math.abs(r[1])/m*100}%"></i></div><b>${mon(r[1])}</b></div>`).join('');
+  return `<div class="res"><div class="w"><div class="seg" style="margin:0 0 18px" role="group" aria-label="ช่วงเวลา">${HOR.map((h,i)=>`<button data-h="${i}" aria-pressed="${hz==i}">${h[0]}</button>`).join('')}</div>
+  <h1>${x.cash<0?`อีก ${n} ปี ร้านจะขาดเงินสด`:`อีก ${n} ปี ร้านจะมีเงินสด`}</h1><div class="big">${mon(Math.abs(x.cash))}</div><p>${fy(n)} หลังหักค่าใช้จ่าย ภาษี เงินลงทุน และเงินที่เจ้าของถอนใช้แล้ว${S.sample?' (คำนวณจากตัวเลขตัวอย่าง)':''}</p>
+  <div class="kp"><div>${x.net<0?'ขาดทุน':'กำไร'}ปีนั้น<b>${mon(Math.abs(x.net))}</b></div><div>ขายเดือนละ<b>${nf(x.units)} คัน</b></div><div>สาขา<b>${x.C} HWC, ${x.W} HWS</b></div><div>พนักงาน<b>${nf(x.heads)} คน</b></div></div></div></div>
+  <div class="w"><section class="np" style="padding-top:22px"><h3>ลองดูถ้ารถขายไม่ได้ตามแผน</h3><div class="seg">${[[0,'ขายได้ตามแผน'],[10,'ต่ำกว่าแผน 10%'],[20,'ต่ำกว่าแผน 20%']].map(o=>`<button data-st="${o[0]}" aria-pressed="${stress==o[0]}">${o[1]}</button>`).join('')}</div></section>
+  <section><h2>จากวันนี้ แต่ละระยะต้องเพิ่มอะไร</h2><p class="mut">ตัวเลขเล็กคือเพิ่มจากระยะก่อนหน้าเท่าไร จำนวนคนเป็นค่าประมาณ</p>${change5(n)}</section>
+  <section><h2>แต่ละปีต้องใช้เงินเท่าไร มาจากสาขาไหน</h2>${money()}</section>
+  <section><h2>รายได้และกำไรแยกสาขา</h2>${branches()}</section>
+  <section><h2>ภาพรวม 20 ปี</h2><div class="seg np">${Object.keys(MET).map(k=>`<button data-m="${k}" aria-pressed="${met==k}">${MET[k][0]}</button>`).join('')}</div>
+  <div class="ch">${vs.map((v,i)=>`<button data-y="${i+1}" class="${v<0?'n':''} ${i+1>n?'off':''} ${sel==i+1?'sel':''}" aria-label="ปีที่ ${i+1} ${met=='units'?nf(v)+' คัน':mon(v)}"><i style="height:${Math.abs(v)/sp*100}%;${v<0?`top:${100-z}%`:`bottom:${z}%`}"></i></button>`).join('')}</div>
+  <div class="ax">${vs.map((v,i)=>`<span>${[1,3,5,10,15,20].includes(i+1)?i+1:''}</span>`).join('')}</div>
+  <div class="read"><b>ปีที่ ${sel}</b> (${fy(sel)}) ขายเดือนละ ${nf(s.units)} คัน ${s.net<0?'ขาดทุน':'กำไร'} ${mon(Math.abs(s.net))} ต้องใช้เงิน ${mon(s.needT)} เงินสดสะสม ${mon(s.cash)}<br><small class="mut">แตะแท่งในกราฟเพื่อดูปีอื่น แท่งลายเฉียงคือค่าติดลบ</small></div></section>
+  <section><h2>สิ่งที่ควรรู้</h2><ul class="ad">${advice().map(t=>`<li>${esc(t)}</li>`).join('')}</ul></section>
+  <section><h2>เงินมาจากไหน ไปที่ไหน ในปีที่ ${n}</h2><h3 style="margin-top:14px">กำไรขั้นต้นที่เข้ามา ${mon(b.inc)}</h3>${hb(inc)}<h3 style="margin-top:18px">จ่ายออก ${mon(b.cost+b.tax)}</h3>${hb(co,1)}</section>
+  <section><h2>แผนลงมือทำ 4 ระยะ</h2><div class="two">${HOR.map((h,i)=>{const p0=i?HOR[i-1][2]:0,r=R[h[2]],f=R[p0],op=r.br.filter(b=>b.y>p0),df=k=>Math.round(r.hc[k])-Math.round(f.hc[k]),hc=GK.filter(k=>df(k)>0).map(k=>`${k=='gen'?'อื่นๆ':DN[k]} ${df(k)}`);return`<article><h3>${h[1]} ${h[0]}</h3><dl><dt>การขาย</dt><dd>จากเดือนละ ${nf(f.units)} คัน เป็น ${nf(r.units)} คัน ในนั้นเป็น EV ${nf(r.units*r.mix.EV)} คัน</dd><dt>สาขา</dt><dd>${op.length?`เปิด ${op.map(b=>`${TN[b.t]} ${esc(b.name)} (ปีที่ ${b.y})`).join(', ')} รวมเป็น ${r.C+r.W} สาขา`:`คงไว้ ${r.C+r.W} สาขา`}</dd><dt>พนักงาน</dt><dd>${hc.length?`รับเพิ่ม ${hc.join(', ')} รวมเป็น ${nf(r.heads)} คน`:`คงไว้ ${nf(r.heads)} คน`}</dd><dt>บริการ</dt><dd>เดือนละ PM ${nf(r.pm)} คัน และ GR ${nf(r.gr)} คัน</dd><dt>อะไหล่</dt><dd>สต๊อกเป็น ${mon(r.stock)} เพิ่ม ${mon(r.stock-f.stock)}</dd><dt>ขนส่ง</dt><dd>${r.vans>f.vans?`เพิ่มรถขนส่ง ${nf(r.vans-f.vans)} คัน `:''}มีทั้งหมด ${nf(r.vans)} คัน</dd><dt>การตลาด</dt><dd>จัดกิจกรรมปีละ ${nf(r.an)} ครั้ง งบ ${mon(r.act)}</dd><dt>ใช้เงิน</dt><dd>ช่วงนี้ต้องใช้รวม ${mon(r.needSum-f.needSum)} เฉลี่ยปีละ ${mon((r.needSum-f.needSum)/(h[2]-p0))}</dd></dl><label for="notes.${i}"><b>สิ่งที่ร้านจะทำ</b></label><textarea class="t" id="notes.${i}" data-t rows="3" placeholder="เช่น ใครรับผิดชอบ เริ่มเมื่อไร">${esc(S.notes[i])}</textarea></article>`}).join('')}</div></section>
+  <section class="np"><h2>เก็บและส่งต่อ</h2><div class="row" style="margin-top:14px"><button class="b p" data-copy>คัดลอกสรุปส่ง LINE</button>${DL?'<button class="b" data-csv>ดาวน์โหลดตาราง 20 ปี</button><button class="b" data-csvb>ดาวน์โหลดตารางรายสาขา</button>':''}${window===top?'<button class="b" data-print>พิมพ์แผน</button>':''}</div></section>
+  <section><h2>วิธีคิดของแอป</h2><ul class="ad mut"><li>เป็นการประมาณเพื่อวางแผน ไม่ใช่งบการเงินหรือคำแนะนำการลงทุน ผลจริงขึ้นกับตลาดและการบริหาร</li><li>เงินในอนาคตรวมของแพงขึ้นปีละ ${nf(S.inf,1)}% แล้ว</li><li>เงินที่ต้องใช้ คือเปิดสาขา ปรับปรุงร้าน รถขนส่ง สต๊อกอะไหล่ที่เพิ่ม สินเชื่อที่ปล่อยเพิ่ม เงินต้นเงินกู้ และเงินที่เจ้าของถอนใช้ ส่วนค่าใช้จ่ายประจำวันหักไว้ในกำไรแล้ว</li><li>กำไรที่ต้องทำอย่างน้อย คือกำไรก่อนภาษีที่ทำให้เงินสดไม่ลดลงในปีนั้น</li><li>ทุกสาขาใช้กำไรต่อคันและค่าแรงต่อคันเท่ากัน รายได้สินเชื่อและรายได้อื่นแบ่งตามจำนวนรถที่ขาย กิจกรรมนับเป็นส่วนกลางและเพิ่มตามจำนวนสาขา</li><li>สต๊อกอะไหล่และคนเพิ่มตามงานที่โต เงินลงทุนในสต๊อกรถใหม่ยังไม่รวม</li><li>สินเชื่อจัดเองนับกำไรทั้งสัญญาในปีที่จัด ภาษีคิดแบบง่าย ไม่รวมค่าเสื่อมราคา</li><li>ทางเลือกขายต่ำกว่าแผนมีผลกับรถใหม่ สินเชื่อ และรถมือสอง ส่วนงานบริการคงตามแผน</li></ul></section></div>`}
+
+/* ---------- แสดงหน้า ---------- */
+function draw(top_){const i=IDS.indexOf(view),s=STEPS[i-1];
+  $('nav').innerHTML=IDS.map((id,k)=>`<button data-go="${id}" ${id==view?'aria-current="step"':''}>${k==0?'หน้าแรก':k==9?'ผลแผน':k+' '+STEPS[k-1][1]}</button>`).join('');
+  LIVE.length=0;$('main').innerHTML=view=='start'?start():view=='result'?result():`<div class="w step"><small class="mut">ขั้นที่ ${i} จาก 8</small><h2>${s[2]}</h2><p>${s[3]}</p>${S.sample?'<p class="mut"><small>ตัวเลขและสาขาที่เห็นเป็นตัวอย่าง กรอกทับได้เลย</small></p>':''}${s[4]()}</div>`;
+  if(LM)liveMaps();$('foot').hidden=view=='start';$('prev').textContent='กลับ';$('next').textContent=view=='result'?'แก้เป้าหมาย':i==8?'ดูผลแผน':'ถัดไป';$('prev').hidden=view=='result';
+  live();if(top_){scrollTo(0,0);const c=$('nav').querySelector('[aria-current]');if(c)$('nav').scrollLeft=c.offsetLeft-$('nav').clientWidth/2+c.offsetWidth/2}}
+function go(v){view=IDS.includes(v)?v:'start';try{if(location.hash.slice(1)!=view)location.hash=view}catch(e){}draw(true)}
+function keep(){const y=scrollY,a=document.activeElement&&document.activeElement.id,op=[...document.querySelectorAll('main details')].map(d=>d.open),sx=[...document.querySelectorAll('main .scroll,main .tabs')].map(d=>d.scrollLeft);draw();[...document.querySelectorAll('main details')].forEach((d,i)=>{if(op[i])d.open=true});[...document.querySelectorAll('main .scroll,main .tabs')].forEach((d,i)=>{if(sx[i])d.scrollLeft=sx[i]});scrollTo(0,y);if(a&&$(a))$(a).focus({preventScroll:true})}
+function toast(t,u){undo=u||null;$('toast').firstChild.textContent=t;$('toast').lastChild.hidden=!u;$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,u?9000:3500)}
+function change(t,fn){const o=copy(S);fn();save();keep();toast(t,o)}
+const parse=t=>{const n=parseFloat(String(t).replace(/[๐-๙]/g,c=>c.charCodeAt(0)-3664).replace(/[−–]/g,'-').replace(/[^\d.\-]/g,''));return Number.isFinite(n)?n:0};
+const lim=(p,v)=>{const neg=/^per\.\d\.(g|s|a)$|^(mg|inf|wage)$/.test(p);if(/^plan\.\d+\.y$/.test(p))v=Math.max(1,Math.min(20,Math.round(v)));if(/\.van$/.test(p))v=Math.round(v);if(p=='own.term')v=Math.min(120,Math.round(v));if(/down|ev$|bad|ramp|^tax|^hire|^pmg/.test(p))v=Math.min(100,v);if(neg)v=Math.min(50,v);return Math.max(neg?-50:0,Math.min(v,1e10))};
+function put(p,v){v=lim(p,Math.round(v*100)/100);set(p,v);S.sample=0;save();live();return v}
+const copyT=async(t,ok)=>{try{await navigator.clipboard.writeText(t);toast(ok);return true}catch(e){return false}};
+const summary=()=>`แผนธุรกิจ ${S.shop||'ร้าน'}${stress?` (กรณีขายต่ำกว่าแผน ${stress}%)`:''}\nวันนี้: ${R[0].C} HWC, ${R[0].W} HWS ขายเดือนละ ${nf(R[0].units)} คัน พนักงาน ${nf(R[0].heads)} คน กำไรหลังภาษีปีละ ${mon(R[0].net)}\n\nกำไรแต่ละสาขาวันนี้ (ต่อปี ก่อนหักส่วนกลาง)\n${R[0].br.map(b=>`- ${TN[b.t]} ${b.name}: ${mon(b.profit)}`).join('\n')}\n`+HOR.map(h=>{const r=R[h[2]];return`\n${h[1]} ${h[0]}\n- ขายเดือนละ ${nf(r.units)} คัน (EV ${nf(r.units*r.mix.EV)} คัน)\n- ${r.C} HWC, ${r.W} HWS พนักงาน ${nf(r.heads)} คน รถขนส่ง ${nf(r.vans)} คัน\n- สต๊อกอะไหล่ ${mon(r.stock)}\n- กำไรหลังภาษีปีละ ${mon(r.net)}\n- เงินที่ต้องใช้สะสม ${mon(r.needSum)}\n- เงินสดสะสม ${mon(r.cash)}`}).join('\n')+S.notes.map((n,i)=>n?`\n\nสิ่งที่จะทำ ${HOR[i][0]}: ${n}`:'').join('')+(S.sample?'\n\n(ตัวเลขตัวอย่าง)':'');
+const cell=v=>typeof v=='number'?Math.round(v):/^[=+\-@]/.test(v)?`"'${v.replace(/"/g,'""')}"`:`"${String(v).replace(/"/g,'""')}"`,mk=a=>'\ufeff'+a.map(r=>r.map(cell).join(',')).join('\r\n');
+const csv=()=>mk([['ปีที่','ช่วงเวลา','HWC','HWS','ขายต่อเดือน','EV ต่อเดือน','PM ต่อเดือน','GR ต่อเดือน',...GK.map(k=>'พนักงาน '+(k=='gen'?'อื่นๆ':DN[k])),'พนักงานรวม','รถขนส่ง','สต๊อกอะไหล่','รายได้','กำไรก่อนภาษี','ภาษี','กำไรหลังภาษี',...Object.values(NEED),'เงินที่ต้องใช้รวม','ต้องทำกำไรก่อนภาษีอย่างน้อย','เงินสดสะสม'],...R.map(r=>[r.y,fy(r.y),r.C,r.W,r.units,r.units*r.mix.EV,r.pm,r.gr,...GK.map(k=>r.hc[k]),r.heads,r.vans,r.stock,r.rev,r.pbt,r.tax,r.net,...Object.keys(NEED).map(k=>r.need[k]),r.needT,r.must,r.cash])]);
+const csvb=()=>mk([['ปีที่','ประเภท','สาขา','จังหวัด','ขายต่อเดือน','PM ต่อเดือน','GR ต่อเดือน','พนักงาน','รถขนส่ง','สต๊อกอะไหล่','รายได้',...SS.map(s=>'กำไร '+s[1]),'ค่าใช้จ่ายร่วมของสาขา','กำไรสาขา'],...R.flatMap(r=>r.br.map(b=>[r.y,TN[b.t],b.name,b.prov,b.units,b.pm,b.gr,b.staffN,b.vans,b.stock,b.rev,...DK.map(k=>b.D[k]),b.shared,b.profit]))]);
+function blank(o,k){if(Array.isArray(o))return o.map(x=>blank(x));if(typeof o=='object'){const r={};for(const i in o)r[i]=blank(o[i],i);return r}return typeof o=='number'&&!['y','lat','lng'].includes(k)?0:o}
+function cleared(){const o=blank(S);['v','y1','per','hire','inf','wage','mg','tax','nb','notes','van'].forEach(k=>o[k]=copy(S[k]));o.inv.sy=S.inv.sy;o.inv.ty=S.inv.ty;o.own.cap=S.own.cap;o.own.term=S.own.term;o.pmg=S.pmg;o.plan=[];o.sample=0;return o}
+const crew=b=>POL[b.t].map(k=>st(b.id,ROLE[DK.indexOf(k)],'ปฏิบัติงาน',0,0));
+function addB(L){for(const x of L){const b=BR(nid('b'),x.t,x.name,x.prov,x.amp,x.lat,x.lng,0,0,0,0,0,0,0,0,0,0);S.br.push(b);S.staff.push(...crew(b));cur=sb=b.id}S.sample=0}
+function pinp(t){t=t.trim();if(!t)return[0,0];try{t=decodeURIComponent(t)}catch(e){}const m=t.match(/!3d(-?\d+\.\d+)!4d(-?\d+\.\d+)/)||t.match(/@(-?\d+\.\d+),(-?\d+\.\d+)/)||t.match(/(-?\d{1,2}\.\d+)\s*,\s*\+?(-?\d{2,3}\.\d+)/);if(!m)return null;const a=+m[1],b=+m[2];return a>5&&a<21&&b>97&&b<106?[a,b]:null}
+
+document.addEventListener('input',e=>{const t=e.target;if(t.dataset.n!=null)put(t.id,parse(t.value));else if(t.dataset.t!=null&&t.tagName!='SELECT'){set(t.id,t.value);if(!t.id.startsWith('notes'))S.sample=0;save();if(t.id=='shop')live()}});
+document.addEventListener('change',e=>{const t=e.target,i=bi();
+  if(t.tagName=='SELECT'&&t.dataset.t!=null){set(t.id,t.value);S.sample=0;save();t.dataset.r!=null?keep():live()}
+  else if(t.id=='ar'){area={p:t.value,o:''};keep()}else if(t.id=='ow'){area.o=t.value===''?'':+t.value;keep()}
+  else if(t.id=='yy'){sel=+t.value;keep()}
+  else if(t.id=='pin'){const p=pinp(t.value);if(!p)$('pinm').innerHTML='<span class="bad">อ่านพิกัดไม่ได้ ถ้าเป็นลิงก์สั้น ให้เปิดลิงก์ในเบราว์เซอร์ก่อน แล้วคัดลอกที่อยู่เต็มมาวาง</span>';else{[S.br[i].lat,S.br[i].lng]=p;S.sample=0;save();keep()}}
+  else if(t.id=='cpf'&&t.value){const f=S.br.find(b=>b.id==t.value),b=S.br[i];change('คัดลอกตัวเลขแล้ว',()=>{['u','on','pm','gr','parts','stock','used','safe','fix','van'].forEach(k=>S.br[i][k]=f[k]);S.staff=S.staff.filter(r=>r.b!=b.id).concat(S.staff.filter(r=>r.b==f.id).map(r=>({...r,b:b.id})));S.sample=0})}
+  else if(/^br\.\d+\.name$/.test(t.id))keep()});
+document.addEventListener('focusin',e=>{if(e.target.dataset.n!=null)setTimeout(()=>{try{e.target.select()}catch(x){}})});
+document.addEventListener('focusout',e=>{const t=e.target;if(t.dataset.n!=null&&t.isConnected)t.value=nf(get(t.id),2)});
+document.addEventListener('keydown',e=>{if(e.key=='Enter'&&e.target.dataset.n!=null)e.target.blur()});
+document.addEventListener('click',async e=>{const b=e.target.closest('button,circle.pin');if(!b)return;const d=b.dataset;
+  if(d.s){$(d.p).value=nf(put(d.p,get(d.p)+ +d.s),2)}
+  else if(d.go)go(d.go);
+  else if(d.b){cur=d.b;keep()}else if(d.sb){sb=d.sb;keep()}
+  else if('tostaff'in d){sb=cur;go('staff')}
+  else if(d.ty){const i=bi();change(`เปลี่ยนเป็น ${TN[d.ty]} แล้ว`,()=>{S.br[i].t=d.ty;const h=new Set(S.staff.filter(r=>r.b==S.br[i].id).map(r=>dep(r.role)));S.staff.push(...crew(S.br[i]).filter(r=>!h.has(dep(r.role))));S.sample=0})}
+  else if(d.addb){change('เพิ่มสาขาแล้ว',()=>addB([{t:d.addb,name:`สาขาที่ ${S.br.length+1}`,prov:area.p||(S.br[0]||{}).prov||'',amp:'',lat:0,lng:0}]))}
+  else if('pull'in d){const ix=[...document.querySelectorAll('[data-ck]:checked')].map(c=>+c.dataset.ck);if(!ix.length){toast('ยังไม่ได้เลือกสาขา');return}
+    let n=0;change('',()=>{if(S.sample){S=cleared();S.br=[];S.staff=[];S.once=[]}const L=ix.map(i=>NET.rows[i]).map(r=>({t:r[1]?'S':'C',name:bn(r),prov:r[2],amp:r[3],lat:r[5]||0,lng:r[6]||0})).filter(x=>!S.br.some(b=>b.name==x.name&&b.prov==x.prov&&b.t==x.t&&b.amp==x.amp));n=L.length;const f=S.br.length;addB(L);if(L.length)cur=sb=S.br[f].id;if(!S.shop)S.shop=NET.own[area.o].slice(0,80);area.o=''});$('toast').firstChild.textContent=n?`เพิ่ม ${n} สาขาแล้ว กรอกตัวเลขของแต่ละสาขาต่อได้เลย`:'สาขาเหล่านี้อยู่ในแผนแล้ว'}
+  else if(d.addp)change('เพิ่มสาขาใหม่ในแผนแล้ว',()=>{const n=S.plan.length+1,l=S.plan[S.plan.length-1];S.plan.push({id:nid('p'),t:d.addp,name:`สาขาใหม่ ${n}`,prov:(l||S.br[0]||{}).prov||'',y:Math.min(20,(l?l.y:0)+2)});S.sample=0})
+  else if(d.h){hz=+d.h;sel=HOR[hz][2];bh=hz+1;view=='result'?keep():go('result')}
+  else if(d.bh){bh=+d.bh;keep()}else if(d.yy){sel=Math.max(1,Math.min(20,sel+ +d.yy));keep()}
+  else if(d.st){stress=+d.st;keep()}else if(d.m){met=d.m;keep()}else if(d.y){sel=+d.y;keep()}
+  else if(d.cap){S.own.cap=+d.cap;save();keep()}
+  else if(d.del){const[l,i]=d.del.split('.');change('ลบแล้ว',()=>{const[x]=S[l].splice(+i,1);if(l=='br')S.staff=S.staff.filter(r=>r.b!=x.id);S.sample=0})}
+  else if(d.add){const l=d.add,n={staff:st(sb,'ขาย','ปฏิบัติงาน',1,12000),act:{name:'',n:1,v:0},once:{name:'',v:0,y:1}}[l]||it('',0);S[l].push(n);S.sample=0;save();keep();const f=$(`${l}.${S[l].length-1}.${l=='staff'?'role':'name'}`);if(f)f.focus()}
+  else if(d.pre)change(`ใช้การเติบโตแบบ${d.pre}แล้ว`,()=>PRE[d.pre].forEach((a,i)=>PK.forEach((k,j)=>S.per[i][k]=a[j])));
+  else if('fit'in d){const u=Math.round(S.br.reduce((t,b)=>t+b.u,0)*100)/100,Q=Object.values(S.mix).reduce((t,m)=>t+m.q,0);change('ปรับจำนวนแล้ว',()=>{const K=Object.keys(S.mix).sort((a,b)=>S.mix[b].q-S.mix[a].q);K.forEach(k=>S.mix[k].q=Math.round(S.mix[k].q*u/Q));S.mix[K[0]].q=Math.max(0,S.mix[K[0]].q+u-K.reduce((t,k)=>t+S.mix[k].q,0));S.sample=0})}
+  else if('clear'in d)change('ล้างตัวเลขแล้ว',()=>S=cleared());
+  else if('demo'in d)change('ใส่ตัวเลขตัวอย่างแล้ว',()=>S=copy(DEF));
+  else if('copy'in d){const t=summary();if(!await copyT(t,'คัดลอกแล้ว นำไปวางใน LINE ได้เลย'))dlgOpen(t)}
+  else if('csv'in d||'csvb'in d){try{await DL.save('csv'in d?{filename:'แผนธุรกิจร้าน 20 ปี.csv',data:csv()}:{filename:'แผนรายสาขา 20 ปี.csv',data:csvb()})}catch(x){toast('ยังไม่ได้ดาวน์โหลด')}}
+  else if('print'in d)print();
+  else if(b.id=='prev')go(IDS[IDS.indexOf(view)-1]);else if(b.id=='next')go(view=='result'?'goal':IDS[IDS.indexOf(view)+1]);
+  else if(b.id=='bigBtn'){const on=document.documentElement.classList.toggle('big');bigUI();try{on?localStorage.setItem(KEY+'-big','1'):localStorage.removeItem(KEY+'-big')}catch(x){}}
+  else if(b.id=='saveBtn')dlgOpen(JSON.stringify(S));
+  else if(b.id=='cl')$('dlg').close();
+  else if(b.id=='cp'){if(await copyT($('code').value,'คัดลอกแล้ว'))$('dlg').close();else{$('code').select();$('dm').textContent='เครื่องนี้คัดลอกให้ไม่ได้ กดค้างที่ข้อความแล้วเลือกคัดลอก'}}
+  else if(b.id=='ld'){let v;try{v=load(JSON.parse($('code').value));if(!JSON.parse($('code').value).mix)throw 0}catch(x){$('dm').textContent='รหัสไม่ครบ ลองคัดลอกใหม่ให้ครบทุกตัว';return}$('dlg').close();change('เปิดแผนแล้ว',()=>S=v)}
+  else if(b.parentNode.id=='toast'&&undo){S=undo;undo=null;$('toast').hidden=true;save();keep()}
+});
+function dlgOpen(t){$('code').value=t;$('dm').textContent='';$('dlg').showModal()}
+function bigUI(){const on=document.documentElement.classList.contains('big');$('bigBtn').textContent=on?'ตัวปกติ':'ตัวใหญ่ขึ้น';$('bigBtn').setAttribute('aria-pressed',on)}
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(IDS.includes(h)&&h!=view){view=h;draw(true)}});
+bigUI();
+{const h=location.hash.slice(1);if(IDS.includes(h))view=h}
+draw(true);
+const later=()=>{const a=document.activeElement;if(a&&/INPUT|TEXTAREA/.test(a.tagName)&&a.closest('main'))a.addEventListener('blur',keep,{once:true});else keep()};
+fetch('thailand.json').then(r=>r.json()).then(j=>{MAP=j;later()}).catch(()=>document.querySelectorAll('.map.wait').forEach(e=>e.textContent='โหลดแผนที่ไม่ได้ กรอกข้อมูลต่อได้ตามปกติ'));
+fetch('network.json').then(r=>r.json()).then(j=>{NET=j;later()}).catch(()=>{});
+if(!window.claude){const c=document.createElement('link'),j=document.createElement('script'),u='leaflet.';c.rel='stylesheet';c.href=u+'css';j.src=u+'js';j.onload=()=>{LM=1;later()};document.head.append(c,j)}
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({S,view,hz,stress,met,sel,bh,cur,sb}));
+const boot=d=>{if(d&&d.S){S=load(d.S);view=IDS.includes(d.view)?d.view:view;hz=d.hz??3;stress=d.stress||0;met=MET[d.met]?d.met:'net';sel=d.sel||20;bh=d.bh||0;cur=d.cur||cur;sb=d.sb||sb;draw()}};
+if(hot?.ready)hot.ready(boot);else boot(hot?.data);
+if(window.claude?.use)claude.use('downloads').then(x=>{DL=x;if(x&&view=='result')keep()}).catch(()=>{});
+else{DL={save:async({filename,data})=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'text/csv'}));a.download=filename;a.click()}};if(view=='result')keep()}
+}
+</script>
+</body>
+</html>
