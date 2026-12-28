@@ -14,3 +14,4 @@
 - Version 11: ไม่มีสาขาตัวอย่าง เลือกช่วงเดือน สัดส่วนหน้าร้าน/ขายส่ง และแบ่งยอดรายสาขาพร้อมยอดคงเหลือ
 - Version 12: เข้าสู่ระบบด้วย User ID และ PIN ของ V14.6 ยอดขายเก็บใน Firestore data/plansales ไม่อยู่ใน repo นี้
 - Version 13: หน้าตา Dark Hologram (ไอคอน Lucide ISC, ฟอนต์ Chakra Petch และ Share Tech Mono OFL)
+- Version 14: ไอคอนนีออนฟ้าทอง ภาพรถรายรุ่น และไอคอนแอปสำหรับติดตั้ง
