@@ -301,7 +301,7 @@ let S=copy(DEF),view='start',hz=3,stress=0,met='net',sel=20,bh=0,cur='b1',sb='b1
 try{TEAM=JSON.parse(localStorage.getItem(KEY+'-team'))}catch(e){}
 try{const j=localStorage.getItem(KEY);if(j)S=load(JSON.parse(j));if(localStorage.getItem(KEY+'-big'))document.documentElement.classList.add('big')}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
-const get=p=>p.split('.').reduce((o,k)=>o[k],S),set=(p,v)=>{const a=p.split('.'),l=a.pop();a.reduce((o,k)=>o[k],S)[l]=v},avgM=m=>(m.q[0]+m.q[1])/2;
+const get=p=>p.split('.').reduce((o,k)=>o==null?o:o[k],S),set=(p,v)=>{const a=p.split('.'),l=a.pop(),o=a.reduce((o,k)=>o==null?o:o[k],S);if(o!=null)o[l]=v},avgM=m=>(m.q[0]+m.q[1])/2;
 const nf=(v,d=0)=>(Math.abs(v)<.5&&!d?0:v).toLocaleString('en-US',{maximumFractionDigits:d});
 const mon=v=>Math.abs(v)>=1e6?nf(v/1e6,Math.abs(v)>=1e8?0:Math.abs(v)>=1e7?1:2)+' ล้านบาท':nf(v)+' บาท',ml=v=>nf(v/1e6,2);
 const cls=v=>v<0?'bad':'good',fy=y=>`ปี ${Y0+y}`,nid=c=>{const n=[...S.br,...S.plan].map(b=>parseInt(b.id.slice(1))||0);return c+(Math.max(0,...n)+1)};
