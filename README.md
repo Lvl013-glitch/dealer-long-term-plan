@@ -12,3 +12,4 @@
 
 ใส่ API Key ใน `config.json` ช่อง `googleMapsKey` (เปิด Maps JavaScript API และ Places API (New) และจำกัด Key ให้ใช้ได้เฉพาะ `https://lvl013-glitch.github.io/*`) ถ้าเว้นว่าง แอปจะใช้ OpenStreetMap
 - Version 11: ไม่มีสาขาตัวอย่าง เลือกช่วงเดือน สัดส่วนหน้าร้าน/ขายส่ง และแบ่งยอดรายสาขาพร้อมยอดคงเหลือ
+- Version 12: เข้าสู่ระบบด้วย User ID และ PIN ของ V14.6 ยอดขายเก็บใน Firestore data/plansales ไม่อยู่ใน repo นี้
